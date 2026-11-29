@@ -1,8 +1,8 @@
 {
  "source": "motion-official",
- "asOf": "2026-11-28T16:00:00Z",
- "sourceCapturedAt": "2026-11-28T16:00:11.093Z",
- "baselineCapturedAt": "2026-11-28T12:00:32.218Z",
+ "asOf": "2026-11-29T00:00:00Z",
+ "sourceCapturedAt": "2026-11-29T00:00:32.477Z",
+ "baselineCapturedAt": "2026-11-28T20:00:32.165Z",
  "stats": {},
  "rows": [
   {
@@ -62,18 +62,26 @@
    "isNew": false
   },
   {
-   "id": "5e9a5bfe-cb85-58f1-926d-16b71ba7b6c2",
-   "name": "Jake Lucky",
-   "handle": null,
-   "position": 8,
-   "delta": 1,
-   "isNew": false
-  },
-  {
    "id": "d9bb6bf0-5dfa-5a03-b8c0-b804e4c38db0",
    "name": "DJ Akademiks",
    "handle": null,
+   "position": 8,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "e56e667f-aaf9-57fb-a415-a8d44f0d514a",
+   "name": "Gary Vaynerchuk",
+   "handle": null,
    "position": 9,
+   "delta": 2,
+   "isNew": false
+  },
+  {
+   "id": "5e9a5bfe-cb85-58f1-926d-16b71ba7b6c2",
+   "name": "Jake Lucky",
+   "handle": null,
+   "position": 10,
    "delta": -1,
    "isNew": false
   },
@@ -81,16 +89,8 @@
    "id": "b53942ba-71a6-5169-a79b-6fda7b52674f",
    "name": "Ludwig",
    "handle": null,
-   "position": 10,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
-   "name": "Lex Fridman",
-   "handle": null,
    "position": 11,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
@@ -98,28 +98,28 @@
    "name": "Greg Isenberg",
    "handle": null,
    "position": 12,
-   "delta": 2,
+   "delta": 1,
    "isNew": false
   },
   {
-   "id": "bcdc0b7d-877b-52e6-be6a-8a9090e6b2ba",
-   "name": "Jim Cramer",
+   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
+   "name": "Lex Fridman",
    "handle": null,
    "position": 13,
    "delta": -1,
    "isNew": false
   },
   {
-   "id": "e56e667f-aaf9-57fb-a415-a8d44f0d514a",
-   "name": "Gary Vaynerchuk",
+   "id": "bcdc0b7d-877b-52e6-be6a-8a9090e6b2ba",
+   "name": "Jim Cramer",
    "handle": null,
    "position": 14,
-   "delta": -1,
+   "delta": 0,
    "isNew": false
   },
   {
-   "id": "3c071339-a0ef-54c3-8db4-e590645978f8",
-   "name": "Jake Paul",
+   "id": "137bb9b6-0dac-5b88-9c1c-5e6b3e3e6905",
+   "name": "Shams Charania",
    "handle": null,
    "position": 15,
    "delta": 0,
@@ -130,15 +130,15 @@
    "name": "Mark Cuban",
    "handle": null,
    "position": 16,
-   "delta": 0,
+   "delta": 1,
    "isNew": false
   },
   {
-   "id": "137bb9b6-0dac-5b88-9c1c-5e6b3e3e6905",
-   "name": "Shams Charania",
+   "id": "3c071339-a0ef-54c3-8db4-e590645978f8",
+   "name": "Jake Paul",
    "handle": null,
    "position": 17,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
@@ -150,50 +150,42 @@
    "isNew": false
   },
   {
-   "id": "aacb69c8-becb-5d57-867a-0b4bb701c937",
-   "name": "Andrej Karpathy",
+   "id": "7af29611-39c9-5c27-8eb8-da2594aaf3d9",
+   "name": "Michael Saylor",
    "handle": null,
    "position": 19,
    "delta": 1,
    "isNew": false
   },
   {
-   "id": "7af29611-39c9-5c27-8eb8-da2594aaf3d9",
-   "name": "Michael Saylor",
+   "id": "aacb69c8-becb-5d57-867a-0b4bb701c937",
+   "name": "Andrej Karpathy",
    "handle": null,
    "position": 20,
    "delta": -1,
    "isNew": false
   },
   {
-   "id": "d32838a4-599d-5c61-adec-f7580eb603cd",
-   "name": "Grimes",
-   "handle": null,
-   "position": 21,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "25620b9a-0958-5b1e-855d-ab5cf12eb93e",
    "name": "Logan Paul",
    "handle": null,
-   "position": 22,
-   "delta": 0,
+   "position": 21,
+   "delta": 1,
    "isNew": false
   },
   {
-   "id": "fcfe7273-3f57-5af1-be8e-3c2451af0cc9",
-   "name": "Chamath Palihapitiya",
+   "id": "d32838a4-599d-5c61-adec-f7580eb603cd",
+   "name": "Grimes",
    "handle": null,
-   "position": 23,
-   "delta": 0,
+   "position": 22,
+   "delta": -1,
    "isNew": false
   },
   {
    "id": "caa50781-199f-53f7-a8cb-81d2e40970d3",
    "name": "Valkyrae",
    "handle": null,
-   "position": 24,
+   "position": 23,
    "delta": 1,
    "isNew": false
   },
@@ -201,16 +193,24 @@
    "id": "edebdfa3-784f-5482-8b27-5675f55c4545",
    "name": "Kai Cenat",
    "handle": null,
-   "position": 25,
-   "delta": -1,
+   "position": 24,
+   "delta": 1,
    "isNew": false
   },
   {
    "id": "cb65f56b-7b30-58fc-b456-0767e1db9ff3",
    "name": "Druski",
    "handle": null,
+   "position": 25,
+   "delta": 1,
+   "isNew": false
+  },
+  {
+   "id": "fcfe7273-3f57-5af1-be8e-3c2451af0cc9",
+   "name": "Chamath Palihapitiya",
+   "handle": null,
    "position": 26,
-   "delta": 0,
+   "delta": -3,
    "isNew": false
   },
   {
@@ -246,40 +246,40 @@
    "isNew": false
   },
   {
-   "id": "d6a7169f-2d9e-50a3-99ba-617d6cc148a4",
-   "name": "AlexFinn",
+   "id": "6a2f6385-3e29-5994-817e-d29b703cdf3a",
+   "name": "Mark Rober",
    "handle": null,
    "position": 31,
    "delta": 1,
    "isNew": false
   },
   {
-   "id": "6a2f6385-3e29-5994-817e-d29b703cdf3a",
-   "name": "Mark Rober",
+   "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
+   "name": "Naval",
    "handle": null,
    "position": 32,
-   "delta": -1,
-   "isNew": false
-  },
-  {
-   "id": "cc7e26d1-1db4-519f-ad4e-71aff733f746",
-   "name": "DogeDesigner",
-   "handle": null,
-   "position": 33,
-   "delta": 1,
+   "delta": 35,
    "isNew": false
   },
   {
    "id": "68c66496-69f2-57fe-a03b-7b1ab64665b1",
    "name": "rasmr",
    "handle": null,
-   "position": 34,
+   "position": 33,
    "delta": 1,
    "isNew": false
   },
   {
-   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
-   "name": "Garry Tan",
+   "id": "90340c16-e403-5eff-a384-cce0c637b5c6",
+   "name": "Kai Trump",
+   "handle": null,
+   "position": 34,
+   "delta": 4,
+   "isNew": false
+  },
+  {
+   "id": "cc7e26d1-1db4-519f-ad4e-71aff733f746",
+   "name": "DogeDesigner",
    "handle": null,
    "position": 35,
    "delta": -2,
@@ -294,11 +294,11 @@
    "isNew": false
   },
   {
-   "id": "90340c16-e403-5eff-a384-cce0c637b5c6",
-   "name": "Kai Trump",
+   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
+   "name": "Bill Ackman",
    "handle": null,
    "position": 37,
-   "delta": 1,
+   "delta": 2,
    "isNew": false
   },
   {
@@ -310,67 +310,67 @@
    "isNew": false
   },
   {
-   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
-   "name": "Bill Ackman",
+   "id": "40fb0ea1-1e57-5a12-bf4c-a09f53a6d385",
+   "name": "Jason",
    "handle": null,
    "position": 39,
    "delta": 1,
    "isNew": false
   },
   {
-   "id": "40fb0ea1-1e57-5a12-bf4c-a09f53a6d385",
-   "name": "Jason",
+   "id": "d6a7169f-2d9e-50a3-99ba-617d6cc148a4",
+   "name": "AlexFinn",
    "handle": null,
    "position": 40,
-   "delta": -1,
+   "delta": -9,
+   "isNew": false
+  },
+  {
+   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
+   "name": "Garry Tan",
+   "handle": null,
+   "position": 41,
+   "delta": -6,
    "isNew": false
   },
   {
    "id": "09a9e9d9-89ea-5b31-957c-ddb28f825466",
    "name": "Beff Jezos",
    "handle": null,
-   "position": 41,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "93eb99be-12bf-5288-b9c0-5793587ac12b",
-   "name": "Sir Doge of the Coin",
-   "handle": null,
    "position": 42,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
-   "name": "Roon",
-   "handle": null,
-   "position": 43,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
    "id": "9fbbb2b0-c103-5631-be1b-89e3601b0eb2",
    "name": "Nikita Bier",
    "handle": null,
+   "position": 43,
+   "delta": 1,
+   "isNew": false
+  },
+  {
+   "id": "93eb99be-12bf-5288-b9c0-5793587ac12b",
+   "name": "Sir Doge of the Coin",
+   "handle": null,
    "position": 44,
-   "delta": 0,
+   "delta": -1,
+   "isNew": false
+  },
+  {
+   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
+   "name": "Roon",
+   "handle": null,
+   "position": 45,
+   "delta": -3,
    "isNew": false
   },
   {
    "id": "48e3454b-3eeb-517a-99cd-a68f6755215d",
    "name": "ChooseRich",
    "handle": null,
-   "position": 45,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
-   "name": "Threadguy",
-   "handle": null,
    "position": 46,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
@@ -382,27 +382,27 @@
    "isNew": false
   },
   {
+   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
+   "name": "Threadguy",
+   "handle": null,
+   "position": 48,
+   "delta": -2,
+   "isNew": false
+  },
+  {
    "id": "a6045306-6ab8-525d-a476-c9c4119f5658",
    "name": "Toly",
    "handle": null,
-   "position": 48,
-   "delta": 0,
+   "position": 49,
+   "delta": -1,
    "isNew": false
   },
   {
    "id": "5585b9d2-6413-541d-8833-4f0ecfe625da",
    "name": "Brian Armstrong",
    "handle": null,
-   "position": 49,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "fabceff4-29ef-552e-838b-8faedb26415f",
-   "name": "Brian Chesky",
-   "handle": null,
    "position": 50,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
@@ -426,7 +426,7 @@
    "name": "Paul Graham",
    "handle": null,
    "position": 53,
-   "delta": 0,
+   "delta": 2,
    "isNew": false
   },
   {
@@ -434,7 +434,7 @@
    "name": "PlaqueBoyMax",
    "handle": null,
    "position": 54,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
@@ -442,7 +442,7 @@
    "name": "Tim Dillon",
    "handle": null,
    "position": 55,
-   "delta": 0,
+   "delta": -1,
    "isNew": false
   },
   {
@@ -466,7 +466,7 @@
    "name": "Shayne Coplan",
    "handle": null,
    "position": 58,
-   "delta": 1,
+   "delta": 0,
    "isNew": false
   },
   {
@@ -474,7 +474,7 @@
    "name": "Mert Mumtaz",
    "handle": null,
    "position": 59,
-   "delta": -1,
+   "delta": 0,
    "isNew": false
   },
   {
@@ -486,11 +486,11 @@
    "isNew": false
   },
   {
-   "id": "bce70ac1-7c16-55e2-a249-b0619ac9a0fe",
-   "name": "David Sacks",
+   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
+   "name": "Vitalik Buterin",
    "handle": null,
    "position": 61,
-   "delta": 0,
+   "delta": 3,
    "isNew": false
   },
   {
@@ -510,11 +510,11 @@
    "isNew": false
   },
   {
-   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
-   "name": "Vitalik Buterin",
+   "id": "fabceff4-29ef-552e-838b-8faedb26415f",
+   "name": "Brian Chesky",
    "handle": null,
    "position": 64,
-   "delta": 2,
+   "delta": -14,
    "isNew": false
   },
   {
@@ -522,7 +522,7 @@
    "name": "Haseeb Qureshi",
    "handle": null,
    "position": 65,
-   "delta": -1,
+   "delta": 0,
    "isNew": false
   },
   {
@@ -530,14 +530,6 @@
    "name": "Aaron Levie",
    "handle": null,
    "position": 66,
-   "delta": -1,
-   "isNew": false
-  },
-  {
-   "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
-   "name": "Naval",
-   "handle": null,
-   "position": 67,
    "delta": 0,
    "isNew": false
   },
@@ -545,24 +537,32 @@
    "id": "e8972afb-64c7-5e82-884a-17cf70e265bb",
    "name": "Mike Solana",
    "handle": null,
-   "position": 68,
-   "delta": 0,
+   "position": 67,
+   "delta": 1,
    "isNew": false
   },
   {
    "id": "342a4a5b-d8a8-5245-a146-7d41267b2b7b",
    "name": "Tarek Mansour",
    "handle": null,
-   "position": 69,
-   "delta": 0,
+   "position": 68,
+   "delta": 1,
    "isNew": false
   },
   {
    "id": "36b225ea-f6fa-5426-bd03-8502b20aab40",
    "name": "xQc",
    "handle": null,
+   "position": 69,
+   "delta": 1,
+   "isNew": false
+  },
+  {
+   "id": "bce70ac1-7c16-55e2-a249-b0619ac9a0fe",
+   "name": "David Sacks",
+   "handle": null,
    "position": 70,
-   "delta": 0,
+   "delta": -9,
    "isNew": false
   },
   {
@@ -638,6 +638,6 @@
    "isNew": false
   }
  ],
- "collectedAt": "2026-11-28T16:47:32.500221Z",
- "slot": "2026-11-28T16"
+ "collectedAt": "2026-11-29T01:11:46.678688Z",
+ "slot": "2026-11-29T01"
 }
