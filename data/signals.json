@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-06T13:14:41.574165Z",
- "snapshotCount": 44,
+ "generatedAt": "2026-12-06T22:44:39.998093Z",
+ "snapshotCount": 45,
  "firstSnapshot": "2026-11-15T20:18:34.118961Z",
- "latestSnapshot": "2026-12-06T13:14:41.469728Z",
- "dataAsOf": "2026-12-06T12:00:00Z",
+ "latestSnapshot": "2026-12-06T22:44:39.812219Z",
+ "dataAsOf": "2026-12-06T20:00:00Z",
  "slotTimes": [
   "2026-11-15T20:00:00Z",
   "2026-11-16T04:00:00Z",
@@ -48,7 +48,8 @@
   "2026-12-05T04:00:00Z",
   "2026-12-05T16:00:00Z",
   "2026-12-06T00:00:00Z",
-  "2026-12-06T12:00:00Z"
+  "2026-12-06T12:00:00Z",
+  "2026-12-06T20:00:00Z"
  ],
  "source": "motion-official",
  "starsCap": 32,
@@ -74,36 +75,36 @@
  },
  "creators": [
   {
-   "name": "Threadguy",
-   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
+   "name": "Cobie",
+   "id": "ca216ca8-478a-528f-9b45-8525eaf2ef7b",
    "handle": null,
-   "position": 26,
-   "delta4h": 2,
-   "delta24h": 8,
-   "delta72h": 16,
-   "acceleration": 2.16,
-   "volatility": 1.5,
-   "momentum": 31.1,
-   "estStars": 4,
-   "value": 7.8,
+   "position": 70,
+   "delta4h": 3,
+   "delta24h": 3,
+   "delta72h": 8,
+   "acceleration": 3.07,
+   "volatility": 0.56,
+   "momentum": 34.2,
+   "estStars": 1,
+   "value": 34.2,
    "tags": [
     "SURGING"
    ],
    "isNew": false
   },
   {
-   "name": "Pat McAfee",
-   "id": "a65b356a-1f71-589f-b12e-08d278462b30",
+   "name": "PlaqueBoyMax",
+   "id": "1dfe081d-34c2-5933-99c9-9485383aa144",
    "handle": null,
-   "position": 4,
+   "position": 26,
    "delta4h": 2,
-   "delta24h": 1,
-   "delta72h": -1,
+   "delta24h": 4,
+   "delta72h": 15,
    "acceleration": 2.07,
-   "volatility": 0.66,
-   "momentum": 21.1,
-   "estStars": 7,
-   "value": 3.0,
+   "volatility": 1.36,
+   "momentum": 24.9,
+   "estStars": 4,
+   "value": 6.2,
    "tags": [
     "SURGING"
    ],
@@ -113,123 +114,33 @@
    "name": "greg",
    "id": "0728df0d-f799-504b-aa99-b02968e153cd",
    "handle": null,
-   "position": 30,
-   "delta4h": 1,
-   "delta24h": 5,
-   "delta72h": 2,
-   "acceleration": 1.26,
-   "volatility": 1.31,
-   "momentum": 17.2,
-   "estStars": 3,
-   "value": 5.7,
-   "tags": [
-    "SLEEPER"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "MINHxDYNASTY",
-   "id": "023a0d73-5631-58da-84ff-d0f5e65804cf",
-   "handle": null,
    "position": 27,
    "delta4h": 2,
-   "delta24h": -1,
-   "delta72h": 9,
-   "acceleration": 2.07,
-   "volatility": 1.69,
-   "momentum": 17.1,
+   "delta24h": 2,
+   "delta72h": 5,
+   "acceleration": 2.23,
+   "volatility": 1.34,
+   "momentum": 22.6,
    "estStars": 4,
-   "value": 4.3,
+   "value": 5.7,
    "tags": [
     "SURGING"
    ],
    "isNew": false
   },
   {
-   "name": "Ansem",
-   "id": "bf7f370c-fada-5c53-84f9-43d5cbd2a5b0",
+   "name": "Palmer Luckey",
+   "id": "4df4b66d-8ac3-5de3-9de2-559e33211984",
    "handle": null,
-   "position": 38,
-   "delta4h": 0,
+   "position": 59,
+   "delta4h": 1,
    "delta24h": 10,
-   "delta72h": 24,
-   "acceleration": 0.4,
-   "volatility": 3.08,
-   "momentum": 13.5,
-   "estStars": 3,
-   "value": 4.5,
-   "tags": [
-    "SLEEPER"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Theo Von",
-   "id": "ebb27868-ea50-5d2d-9261-2d21ffcc7b94",
-   "handle": null,
-   "position": 8,
-   "delta4h": 0,
-   "delta24h": 9,
-   "delta72h": 19,
-   "acceleration": 0.02,
-   "volatility": 0.69,
-   "momentum": 12.9,
-   "estStars": 6,
-   "value": 2.1,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Garry Tan",
-   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
-   "handle": null,
-   "position": 36,
-   "delta4h": 1,
-   "delta24h": 4,
-   "delta72h": 3,
-   "acceleration": 0.79,
-   "volatility": 2.55,
-   "momentum": 12.6,
-   "estStars": 3,
-   "value": 4.2,
-   "tags": [
-    "SLEEPER"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Martin Shkreli",
-   "id": "68e921a1-d7d5-5972-bd91-0ac4976d57f0",
-   "handle": null,
-   "position": 25,
-   "delta4h": 0,
-   "delta24h": 8,
-   "delta72h": 29,
-   "acceleration": 0.21,
-   "volatility": 2.12,
-   "momentum": 10.7,
-   "estStars": 4,
-   "value": 2.7,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Tim Dillon",
-   "id": "fbd10f4e-634e-53c1-8dba-5c50f8636286",
-   "handle": null,
-   "position": 57,
-   "delta4h": 1,
-   "delta24h": 1,
-   "delta72h": 0,
-   "acceleration": 1.02,
-   "volatility": 0.9,
-   "momentum": 10.7,
+   "delta72h": 15,
+   "acceleration": 0.84,
+   "volatility": 2.36,
+   "momentum": 22.0,
    "estStars": 2,
-   "value": 5.3,
+   "value": 11.0,
    "tags": [
     "SLEEPER"
    ],
@@ -239,17 +150,125 @@
    "name": "Flood",
    "id": "4b981eac-57ce-58c4-b4ab-823ef777c37c",
    "handle": null,
-   "position": 51,
-   "delta4h": 0,
-   "delta24h": 6,
-   "delta72h": 18,
-   "acceleration": 0.21,
+   "position": 50,
+   "delta4h": 1,
+   "delta24h": 7,
+   "delta72h": 14,
+   "acceleration": 1.2,
    "volatility": 1.39,
-   "momentum": 8.4,
+   "momentum": 19.9,
    "estStars": 2,
-   "value": 4.2,
+   "value": 9.9,
    "tags": [
     "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Ansem",
+   "id": "bf7f370c-fada-5c53-84f9-43d5cbd2a5b0",
+   "handle": null,
+   "position": 37,
+   "delta4h": 0,
+   "delta24h": 11,
+   "delta72h": 29,
+   "acceleration": 0.39,
+   "volatility": 3.05,
+   "momentum": 15.0,
+   "estStars": 3,
+   "value": 5.0,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Martin Shkreli",
+   "id": "68e921a1-d7d5-5972-bd91-0ac4976d57f0",
+   "handle": null,
+   "position": 24,
+   "delta4h": 0,
+   "delta24h": 9,
+   "delta72h": 30,
+   "acceleration": 0.2,
+   "volatility": 2.09,
+   "momentum": 12.2,
+   "estStars": 4,
+   "value": 3.0,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Andy",
+   "id": "3743c6dd-f7da-5daa-aec0-6ad5b37fd125",
+   "handle": null,
+   "position": 66,
+   "delta4h": 1,
+   "delta24h": 1,
+   "delta72h": -4,
+   "acceleration": 1.16,
+   "volatility": 0.58,
+   "momentum": 11.6,
+   "estStars": 1,
+   "value": 11.6,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Michael Saylor",
+   "id": "7af29611-39c9-5c27-8eb8-da2594aaf3d9",
+   "handle": null,
+   "position": 19,
+   "delta4h": 1,
+   "delta24h": 3,
+   "delta72h": 8,
+   "acceleration": 1.16,
+   "volatility": 4.19,
+   "momentum": 10.9,
+   "estStars": 4,
+   "value": 2.7,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Andrej Karpathy",
+   "id": "aacb69c8-becb-5d57-867a-0b4bb701c937",
+   "handle": null,
+   "position": 58,
+   "delta4h": 1,
+   "delta24h": 1,
+   "delta72h": 1,
+   "acceleration": 0.91,
+   "volatility": 0.95,
+   "momentum": 10.2,
+   "estStars": 2,
+   "value": 5.1,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Zohran Mamdani",
+   "id": "d59b284b-deca-5612-996e-0f3c2aae3ec1",
+   "handle": null,
+   "position": 6,
+   "delta4h": 1,
+   "delta24h": 0,
+   "delta72h": -1,
+   "acceleration": 1.02,
+   "volatility": 0.52,
+   "momentum": 9.6,
+   "estStars": 6,
+   "value": 1.6,
+   "tags": [
+    "COILED"
    ],
    "isNew": false
   },
@@ -261,8 +280,8 @@
    "delta4h": 1,
    "delta24h": 0,
    "delta72h": -3,
-   "acceleration": 0.81,
-   "volatility": 1.04,
+   "acceleration": 0.8,
+   "volatility": 1.03,
    "momentum": 8.2,
    "estStars": 4,
    "value": 2.0,
@@ -272,36 +291,36 @@
    "isNew": false
   },
   {
-   "name": "PlaqueBoyMax",
-   "id": "1dfe081d-34c2-5933-99c9-9485383aa144",
+   "name": "Grimes",
+   "id": "d32838a4-599d-5c61-adec-f7580eb603cd",
    "handle": null,
-   "position": 24,
-   "delta4h": 0,
-   "delta24h": 6,
-   "delta72h": 29,
-   "acceleration": 0.07,
-   "volatility": 1.34,
-   "momentum": 7.9,
-   "estStars": 4,
-   "value": 2.0,
+   "position": 29,
+   "delta4h": 1,
+   "delta24h": -1,
+   "delta72h": -10,
+   "acceleration": 1.05,
+   "volatility": 0.98,
+   "momentum": 7.7,
+   "estStars": 3,
+   "value": 2.6,
    "tags": [
-    "COILED"
+    "SLEEPER"
    ],
    "isNew": false
   },
   {
-   "name": "Cobie",
-   "id": "ca216ca8-478a-528f-9b45-8525eaf2ef7b",
+   "name": "xQc",
+   "id": "36b225ea-f6fa-5426-bd03-8502b20aab40",
    "handle": null,
-   "position": 73,
-   "delta4h": 0,
-   "delta24h": 5,
-   "delta72h": 5,
-   "acceleration": 0.07,
-   "volatility": 0.33,
-   "momentum": 7.5,
+   "position": 67,
+   "delta4h": 1,
+   "delta24h": -1,
+   "delta72h": 2,
+   "acceleration": 1.25,
+   "volatility": 1.91,
+   "momentum": 7.6,
    "estStars": 1,
-   "value": 7.5,
+   "value": 7.6,
    "tags": [
     "SLEEPER"
    ],
@@ -311,13 +330,13 @@
    "name": "Clemente",
    "id": "8ff2ee17-bcce-57fe-abe9-c01f26653eff",
    "handle": null,
-   "position": 19,
+   "position": 18,
    "delta4h": 0,
    "delta24h": 5,
-   "delta72h": 6,
+   "delta72h": 5,
    "acceleration": 0.14,
-   "volatility": 0.92,
-   "momentum": 7.1,
+   "volatility": 0.91,
+   "momentum": 7.2,
    "estStars": 4,
    "value": 1.8,
    "tags": [
@@ -326,36 +345,126 @@
    "isNew": false
   },
   {
-   "name": "Vlad Tenev",
-   "id": "79c190af-06a7-5afa-a7b6-094bfcd0f80b",
+   "name": "Dave Portnoy",
+   "id": "5aff38c9-c6fc-55ac-a40b-125579b540ad",
    "handle": null,
-   "position": 64,
+   "position": 3,
    "delta4h": 1,
-   "delta24h": -2,
-   "delta72h": -5,
-   "acceleration": 0.95,
-   "volatility": 1.25,
-   "momentum": 5.6,
-   "estStars": 1,
-   "value": 5.6,
+   "delta24h": -1,
+   "delta72h": 7,
+   "acceleration": 0.84,
+   "volatility": 0.8,
+   "momentum": 7.1,
+   "estStars": 7,
+   "value": 1.0,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Bryan Johnson",
+   "id": "13e67500-bbcb-52b4-9c2a-d001b8d2fa86",
+   "handle": null,
+   "position": 2,
+   "delta4h": 0,
+   "delta24h": 5,
+   "delta72h": 1,
+   "acceleration": -0.02,
+   "volatility": 0.61,
+   "momentum": 6.8,
+   "estStars": 8,
+   "value": 0.8,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Coffeezilla",
+   "id": "eea1575a-3baa-5ac2-9753-d72a539ab1d6",
+   "handle": null,
+   "position": 60,
+   "delta4h": 1,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.64,
+   "volatility": 2.15,
+   "momentum": 6.4,
+   "estStars": 2,
+   "value": 3.2,
    "tags": [
     "SLEEPER"
    ],
    "isNew": false
   },
   {
-   "name": "Beff Jezos",
-   "id": "09a9e9d9-89ea-5b31-957c-ddb28f825466",
+   "name": "Jack Butcher",
+   "id": "8db9fff2-8944-5571-8da8-343023d5cf27",
    "handle": null,
-   "position": 42,
+   "position": 65,
+   "delta4h": 1,
+   "delta24h": -1,
+   "delta72h": -4,
+   "acceleration": 1.27,
+   "volatility": 3.45,
+   "momentum": 6.1,
+   "estStars": 1,
+   "value": 6.1,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Greg Isenberg",
+   "id": "8e99ee2e-a1bc-587a-8bb1-b333312e8076",
+   "handle": null,
+   "position": 10,
+   "delta4h": 0,
+   "delta24h": 5,
+   "delta72h": 4,
+   "acceleration": -0.07,
+   "volatility": 1.25,
+   "momentum": 6.0,
+   "estStars": 5,
+   "value": 1.2,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Jake Paul",
+   "id": "3c071339-a0ef-54c3-8db4-e590645978f8",
+   "handle": null,
+   "position": 15,
    "delta4h": 0,
    "delta24h": 4,
-   "delta72h": -4,
-   "acceleration": 0.14,
-   "volatility": 1.36,
+   "delta72h": 1,
+   "acceleration": 0.05,
+   "volatility": 0.97,
    "momentum": 5.2,
-   "estStars": 3,
-   "value": 1.7,
+   "estStars": 5,
+   "value": 1.0,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Vitalik Buterin",
+   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
+   "handle": null,
+   "position": 44,
+   "delta4h": 1,
+   "delta24h": 1,
+   "delta72h": 11,
+   "acceleration": 0.02,
+   "volatility": 2.38,
+   "momentum": 5.2,
+   "estStars": 2,
+   "value": 2.6,
    "tags": [
     "SLEEPER"
    ],
@@ -368,9 +477,9 @@
    "position": 47,
    "delta4h": 0,
    "delta24h": 3,
-   "delta72h": 3,
-   "acceleration": 0.65,
-   "volatility": 2.26,
+   "delta72h": 0,
+   "acceleration": 0.64,
+   "volatility": 2.23,
    "momentum": 4.8,
    "estStars": 2,
    "value": 2.4,
@@ -380,107 +489,35 @@
    "isNew": false
   },
   {
-   "name": "Mike Solana",
-   "id": "e8972afb-64c7-5e82-884a-17cf70e265bb",
+   "name": "Garry Tan",
+   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
    "handle": null,
-   "position": 62,
+   "position": 36,
    "delta4h": 0,
-   "delta24h": 3,
-   "delta72h": 10,
-   "acceleration": 0.16,
-   "volatility": 1.0,
+   "delta24h": 5,
+   "delta72h": 4,
+   "acceleration": -0.23,
+   "volatility": 2.52,
    "momentum": 4.1,
-   "estStars": 2,
-   "value": 2.0,
+   "estStars": 3,
+   "value": 1.4,
    "tags": [
     "SLEEPER"
    ],
    "isNew": false
   },
   {
-   "name": "Brian Chesky",
-   "id": "fabceff4-29ef-552e-838b-8faedb26415f",
+   "name": "AlexFinn",
+   "id": "d6a7169f-2d9e-50a3-99ba-617d6cc148a4",
    "handle": null,
-   "position": 54,
+   "position": 42,
    "delta4h": 1,
    "delta24h": -3,
-   "delta72h": 10,
-   "acceleration": 1.14,
-   "volatility": 2.83,
-   "momentum": 3.2,
-   "estStars": 2,
-   "value": 1.6,
-   "tags": [
-    "SLEEPER"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Greg Isenberg",
-   "id": "8e99ee2e-a1bc-587a-8bb1-b333312e8076",
-   "handle": null,
-   "position": 10,
-   "delta4h": 0,
-   "delta24h": 3,
-   "delta72h": 2,
-   "acceleration": -0.07,
-   "volatility": 1.27,
-   "momentum": 2.9,
-   "estStars": 5,
-   "value": 0.6,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Bryan Johnson",
-   "id": "13e67500-bbcb-52b4-9c2a-d001b8d2fa86",
-   "handle": null,
-   "position": 2,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": -1,
-   "acceleration": -0.02,
-   "volatility": 0.62,
-   "momentum": 2.3,
-   "estStars": 8,
-   "value": 0.3,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Jake Paul",
-   "id": "3c071339-a0ef-54c3-8db4-e590645978f8",
-   "handle": null,
-   "position": 17,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": -2,
-   "acceleration": 0.05,
-   "volatility": 0.98,
-   "momentum": 2.2,
-   "estStars": 4,
-   "value": 0.6,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Toly",
-   "id": "a6045306-6ab8-525d-a476-c9c4119f5658",
-   "handle": null,
-   "position": 53,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": -8,
-   "acceleration": -0.02,
-   "volatility": 1.16,
-   "momentum": 1.8,
-   "estStars": 2,
+   "delta72h": -11,
+   "acceleration": 1.02,
+   "volatility": 2.86,
+   "momentum": 2.7,
+   "estStars": 3,
    "value": 0.9,
    "tags": [
     "SLEEPER"
@@ -488,18 +525,90 @@
    "isNew": false
   },
   {
-   "name": "Palmer Luckey",
-   "id": "4df4b66d-8ac3-5de3-9de2-559e33211984",
+   "name": "Mike Solana",
+   "id": "e8972afb-64c7-5e82-884a-17cf70e265bb",
    "handle": null,
-   "position": 69,
+   "position": 63,
+   "delta4h": 0,
+   "delta24h": 2,
+   "delta72h": 10,
+   "acceleration": 0.16,
+   "volatility": 0.99,
+   "momentum": 2.7,
+   "estStars": 2,
+   "value": 1.4,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Paul Graham",
+   "id": "84f5d0b9-8ca5-5490-a7e9-525e7cb248c4",
+   "handle": null,
+   "position": 57,
+   "delta4h": 0,
+   "delta24h": 4,
+   "delta72h": -11,
+   "acceleration": -0.48,
+   "volatility": 1.81,
+   "momentum": 2.3,
+   "estStars": 2,
+   "value": 1.1,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Ludwig",
+   "id": "b53942ba-71a6-5169-a79b-6fda7b52674f",
+   "handle": null,
+   "position": 11,
+   "delta4h": 0,
+   "delta24h": 2,
+   "delta72h": -4,
+   "acceleration": 0.25,
+   "volatility": 1.77,
+   "momentum": 2.2,
+   "estStars": 5,
+   "value": 0.4,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Jake Lucky",
+   "id": "5e9a5bfe-cb85-58f1-926d-16b71ba7b6c2",
+   "handle": null,
+   "position": 14,
    "delta4h": 0,
    "delta24h": 3,
-   "delta72h": 2,
-   "acceleration": -0.16,
-   "volatility": 2.38,
-   "momentum": 1.5,
-   "estStars": 1,
-   "value": 1.5,
+   "delta72h": -3,
+   "acceleration": -0.34,
+   "volatility": 1.01,
+   "momentum": 2.1,
+   "estStars": 5,
+   "value": 0.4,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Tarek Mansour",
+   "id": "342a4a5b-d8a8-5245-a146-7d41267b2b7b",
+   "handle": null,
+   "position": 52,
+   "delta4h": 0,
+   "delta24h": 4,
+   "delta72h": -3,
+   "acceleration": -0.34,
+   "volatility": 2.55,
+   "momentum": 2.1,
+   "estStars": 2,
+   "value": 1.1,
    "tags": [
     "SLEEPER"
    ],
@@ -512,32 +621,14 @@
    "position": 16,
    "delta4h": 0,
    "delta24h": 2,
-   "delta72h": 4,
+   "delta72h": 2,
    "acceleration": -0.05,
-   "volatility": 1.54,
+   "volatility": 1.52,
    "momentum": 1.3,
    "estStars": 5,
    "value": 0.3,
    "tags": [
     "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Brian Armstrong",
-   "id": "5585b9d2-6413-541d-8833-4f0ecfe625da",
-   "handle": null,
-   "position": 50,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": 5,
-   "acceleration": 0.02,
-   "volatility": 1.91,
-   "momentum": 1.2,
-   "estStars": 2,
-   "value": 0.6,
-   "tags": [
-    "SLEEPER"
    ],
    "isNew": false
   },
@@ -550,7 +641,7 @@
    "delta24h": 1,
    "delta72h": -2,
    "acceleration": 0.14,
-   "volatility": 0.99,
+   "volatility": 0.98,
    "momentum": 1.1,
    "estStars": 3,
    "value": 0.4,
@@ -560,20 +651,20 @@
    "isNew": false
   },
   {
-   "name": "Ludwig",
-   "id": "b53942ba-71a6-5169-a79b-6fda7b52674f",
+   "name": "Bill Ackman",
+   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
    "handle": null,
-   "position": 11,
+   "position": 38,
    "delta4h": 0,
-   "delta24h": 1,
-   "delta72h": 2,
-   "acceleration": 0.26,
-   "volatility": 1.79,
-   "momentum": 0.8,
-   "estStars": 5,
-   "value": 0.2,
+   "delta24h": 2,
+   "delta72h": -2,
+   "acceleration": -0.16,
+   "volatility": 1.49,
+   "momentum": 0.9,
+   "estStars": 3,
+   "value": 0.3,
    "tags": [
-    "STEADY"
+    "SLEEPER"
    ],
    "isNew": false
   },
@@ -584,32 +675,122 @@
    "position": 46,
    "delta4h": 0,
    "delta24h": 1,
-   "delta72h": 10,
+   "delta72h": 7,
    "acceleration": 0.3,
-   "volatility": 1.87,
-   "momentum": 0.8,
+   "volatility": 1.85,
+   "momentum": 0.9,
    "estStars": 2,
-   "value": 0.4,
+   "value": 0.5,
    "tags": [
     "SLEEPER"
    ],
    "isNew": false
   },
   {
-   "name": "John Coogan",
-   "id": "48148786-dcea-561a-a82d-4c7f2f8dc6c4",
+   "name": "Kai Cenat",
+   "id": "edebdfa3-784f-5482-8b27-5675f55c4545",
    "handle": null,
-   "position": 68,
+   "position": 34,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": -5,
+   "acceleration": 0.48,
+   "volatility": 1.31,
+   "momentum": 0.6,
+   "estStars": 3,
+   "value": 0.2,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "rasmr",
+   "id": "68c66496-69f2-57fe-a03b-7b1ab64665b1",
+   "handle": null,
+   "position": 39,
+   "delta4h": 0,
+   "delta24h": 3,
+   "delta72h": -1,
+   "acceleration": -0.23,
+   "volatility": 2.94,
+   "momentum": 0.6,
+   "estStars": 3,
+   "value": 0.2,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "David Senra",
+   "id": "0682efbd-2cc0-541d-903f-0fb117295a93",
+   "handle": null,
+   "position": 31,
+   "delta4h": 1,
+   "delta24h": -6,
+   "delta72h": -7,
+   "acceleration": 1.07,
+   "volatility": 1.19,
+   "momentum": 0.1,
+   "estStars": 3,
+   "value": 0.0,
+   "tags": [
+    "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Jordi Hays",
+   "id": "b3c90095-e843-5999-96ba-a2bd00619bf8",
+   "handle": null,
+   "position": 78,
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": -1,
-   "acceleration": 0.21,
-   "volatility": 0.5,
-   "momentum": 0.3,
+   "acceleration": 0.11,
+   "volatility": 0.38,
+   "momentum": 0.1,
    "estStars": 1,
-   "value": 0.3,
+   "value": 0.1,
    "tags": [
     "SLEEPER"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Marc Andreessen",
+   "id": "40ab08c3-1346-554c-8ac0-679a41ae3276",
+   "handle": null,
+   "position": 77,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": -1,
+   "acceleration": 0.16,
+   "volatility": 0.67,
+   "momentum": -0.0,
+   "estStars": 1,
+   "value": -0.0,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "MINHxDYNASTY",
+   "id": "023a0d73-5631-58da-84ff-d0f5e65804cf",
+   "handle": null,
+   "position": 23,
+   "delta4h": 0,
+   "delta24h": 1,
+   "delta72h": 7,
+   "acceleration": 0.02,
+   "volatility": 1.67,
+   "momentum": -0.1,
+   "estStars": 4,
+   "value": -0.0,
+   "tags": [
+    "STEADY"
    ],
    "isNew": false
   },
@@ -638,9 +819,9 @@
    "position": 48,
    "delta4h": 0,
    "delta24h": 1,
-   "delta72h": -4,
+   "delta72h": -5,
    "acceleration": -0.02,
-   "volatility": 1.6,
+   "volatility": 1.58,
    "momentum": -0.2,
    "estStars": 2,
    "value": -0.1,
@@ -650,16 +831,52 @@
    "isNew": false
   },
   {
-   "name": "Zohran Mamdani",
-   "id": "d59b284b-deca-5612-996e-0f3c2aae3ec1",
+   "name": "David Holz",
+   "id": "a86b292c-9a9c-5efc-b039-f4307b110415",
    "handle": null,
-   "position": 7,
+   "position": 75,
    "delta4h": 0,
    "delta24h": 0,
-   "delta72h": -2,
-   "acceleration": 0.02,
-   "volatility": 0.5,
+   "delta72h": -3,
+   "acceleration": 0.05,
+   "volatility": 0.56,
    "momentum": -0.4,
+   "estStars": 1,
+   "value": -0.4,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Dylan Field",
+   "id": "cac731d7-dc8b-5964-9a61-75287b134e27",
+   "handle": null,
+   "position": 76,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": -1,
+   "acceleration": 0.05,
+   "volatility": 0.73,
+   "momentum": -0.5,
+   "estStars": 1,
+   "value": -0.5,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Theo Von",
+   "id": "ebb27868-ea50-5d2d-9261-2d21ffcc7b94",
+   "handle": null,
+   "position": 8,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 18,
+   "acceleration": 0.02,
+   "volatility": 0.68,
+   "momentum": -0.6,
    "estStars": 6,
    "value": -0.1,
    "tags": [
@@ -674,9 +891,9 @@
    "position": 13,
    "delta4h": 0,
    "delta24h": 1,
-   "delta72h": 3,
+   "delta72h": 2,
    "acceleration": -0.16,
-   "volatility": 1.49,
+   "volatility": 1.48,
    "momentum": -0.6,
    "estStars": 5,
    "value": -0.1,
@@ -686,125 +903,17 @@
    "isNew": false
   },
   {
-   "name": "Taiki Maeda",
-   "id": "e6bfeabf-85b7-59da-8235-19583d860cb6",
+   "name": "IShowSpeed",
+   "id": "ba610970-8b9e-5959-9d6a-d0a6eb6be4a4",
    "handle": null,
-   "position": 63,
+   "position": 5,
    "delta4h": 0,
    "delta24h": 0,
-   "delta72h": 3,
-   "acceleration": 0.14,
-   "volatility": 1.18,
-   "momentum": -0.6,
-   "estStars": 2,
-   "value": -0.3,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Jake Lucky",
-   "id": "5e9a5bfe-cb85-58f1-926d-16b71ba7b6c2",
-   "handle": null,
-   "position": 14,
-   "delta4h": 0,
-   "delta24h": 1,
-   "delta72h": -3,
-   "acceleration": -0.35,
-   "volatility": 1.02,
-   "momentum": -0.9,
-   "estStars": 5,
-   "value": -0.2,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "rasmr",
-   "id": "68c66496-69f2-57fe-a03b-7b1ab64665b1",
-   "handle": null,
-   "position": 39,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": 4,
-   "acceleration": -0.23,
-   "volatility": 2.98,
-   "momentum": -0.9,
-   "estStars": 3,
-   "value": -0.3,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "xQc",
-   "id": "36b225ea-f6fa-5426-bd03-8502b20aab40",
-   "handle": null,
-   "position": 67,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 3,
-   "acceleration": 0.26,
-   "volatility": 1.92,
-   "momentum": -0.9,
-   "estStars": 1,
-   "value": -0.9,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Tarek Mansour",
-   "id": "342a4a5b-d8a8-5245-a146-7d41267b2b7b",
-   "handle": null,
-   "position": 52,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": 0,
-   "acceleration": -0.35,
-   "volatility": 2.58,
-   "momentum": -1.0,
-   "estStars": 2,
-   "value": -0.5,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Andrej Karpathy",
-   "id": "aacb69c8-becb-5d57-867a-0b4bb701c937",
-   "handle": null,
-   "position": 59,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": -41,
+   "delta72h": 17,
    "acceleration": -0.09,
-   "volatility": 0.95,
-   "momentum": -1.3,
-   "estStars": 2,
-   "value": -0.7,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Dave Portnoy",
-   "id": "5aff38c9-c6fc-55ac-a40b-125579b540ad",
-   "handle": null,
-   "position": 3,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 6,
-   "acceleration": -0.16,
-   "volatility": 0.8,
-   "momentum": -1.4,
-   "estStars": 7,
+   "volatility": 0.84,
+   "momentum": -1.2,
+   "estStars": 6,
    "value": -0.2,
    "tags": [
     "COILED"
@@ -812,128 +921,38 @@
    "isNew": false
   },
   {
-   "name": "Jordi Hays",
-   "id": "b3c90095-e843-5999-96ba-a2bd00619bf8",
+   "name": "Toly",
+   "id": "a6045306-6ab8-525d-a476-c9c4119f5658",
    "handle": null,
-   "position": 78,
+   "position": 54,
    "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": -1,
-   "acceleration": 0.12,
-   "volatility": 0.38,
-   "momentum": -1.4,
-   "estStars": 1,
-   "value": -1.4,
+   "delta24h": 0,
+   "delta72h": -4,
+   "acceleration": -0.02,
+   "volatility": 1.14,
+   "momentum": -1.2,
+   "estStars": 2,
+   "value": -0.6,
    "tags": [
     "COILED"
    ],
    "isNew": false
   },
   {
-   "name": "Marc Andreessen",
-   "id": "40ab08c3-1346-554c-8ac0-679a41ae3276",
+   "name": "John Coogan",
+   "id": "48148786-dcea-561a-a82d-4c7f2f8dc6c4",
    "handle": null,
-   "position": 77,
-   "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": -3,
-   "acceleration": 0.16,
-   "volatility": 0.67,
-   "momentum": -1.5,
-   "estStars": 1,
-   "value": -1.5,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Lex Fridman",
-   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
-   "handle": null,
-   "position": 23,
-   "delta4h": 0,
-   "delta24h": 2,
-   "delta72h": 8,
-   "acceleration": 0.09,
-   "volatility": 5.2,
-   "momentum": -1.8,
-   "estStars": 4,
-   "value": -0.5,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "David Holz",
-   "id": "a86b292c-9a9c-5efc-b039-f4307b110415",
-   "handle": null,
-   "position": 75,
+   "position": 69,
    "delta4h": 0,
    "delta24h": -1,
    "delta72h": -2,
-   "acceleration": 0.05,
-   "volatility": 0.56,
-   "momentum": -1.9,
+   "acceleration": 0.2,
+   "volatility": 0.5,
+   "momentum": -1.2,
    "estStars": 1,
-   "value": -1.9,
+   "value": -1.2,
    "tags": [
     "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Dylan Field",
-   "id": "cac731d7-dc8b-5964-9a61-75287b134e27",
-   "handle": null,
-   "position": 76,
-   "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": -1,
-   "acceleration": 0.05,
-   "volatility": 0.74,
-   "momentum": -2.0,
-   "estStars": 1,
-   "value": -2.0,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Kai Cenat",
-   "id": "edebdfa3-784f-5482-8b27-5675f55c4545",
-   "handle": null,
-   "position": 34,
-   "delta4h": 0,
-   "delta24h": -2,
-   "delta72h": -8,
-   "acceleration": 0.49,
-   "volatility": 1.32,
-   "momentum": -2.4,
-   "estStars": 3,
-   "value": -0.8,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Haseeb Qureshi",
-   "id": "4dd941d9-6394-54dc-a5e6-000ced3e7e62",
-   "handle": null,
-   "position": 71,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": -10,
-   "acceleration": 0.12,
-   "volatility": 3.05,
-   "momentum": -2.6,
-   "estStars": 1,
-   "value": -2.6,
-   "tags": [
-    "STEADY"
    ],
    "isNew": false
   },
@@ -943,85 +962,49 @@
    "handle": null,
    "position": 9,
    "delta4h": 0,
-   "delta24h": -1,
+   "delta24h": 0,
    "delta72h": -1,
    "acceleration": 0.07,
-   "volatility": 1.66,
-   "momentum": -2.9,
+   "volatility": 1.64,
+   "momentum": -1.4,
    "estStars": 5,
-   "value": -0.6,
+   "value": -0.3,
    "tags": [
     "STEADY"
    ],
    "isNew": false
   },
   {
-   "name": "Jason",
-   "id": "40fb0ea1-1e57-5a12-bf4c-a09f53a6d385",
+   "name": "Lex Fridman",
+   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
    "handle": null,
-   "position": 44,
+   "position": 25,
    "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": -4,
-   "acceleration": -0.09,
-   "volatility": 1.08,
-   "momentum": -2.9,
-   "estStars": 2,
-   "value": -1.4,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Andy",
-   "id": "3743c6dd-f7da-5daa-aec0-6ad5b37fd125",
-   "handle": null,
-   "position": 66,
-   "delta4h": 0,
-   "delta24h": -2,
-   "delta72h": -1,
-   "acceleration": 0.16,
-   "volatility": 0.56,
-   "momentum": -2.9,
-   "estStars": 1,
-   "value": -2.9,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Balaji",
-   "id": "2c8b06ca-002a-534c-94f5-f027634f671e",
-   "handle": null,
-   "position": 70,
-   "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": 6,
-   "acceleration": -0.02,
-   "volatility": 1.56,
-   "momentum": -3.1,
-   "estStars": 1,
-   "value": -3.1,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Coffeezilla",
-   "id": "eea1575a-3baa-5ac2-9753-d72a539ab1d6",
-   "handle": null,
-   "position": 60,
-   "delta4h": 0,
-   "delta24h": 0,
+   "delta24h": 2,
    "delta72h": 0,
-   "acceleration": -0.37,
-   "volatility": 2.18,
-   "momentum": -3.7,
+   "acceleration": 0.09,
+   "volatility": 5.14,
+   "momentum": -1.8,
+   "estStars": 4,
+   "value": -0.5,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Roon",
+   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
+   "handle": null,
+   "position": 56,
+   "delta4h": 0,
+   "delta24h": -1,
+   "delta72h": -5,
+   "acceleration": 0.3,
+   "volatility": 1.64,
+   "momentum": -1.9,
    "estStars": 2,
-   "value": -1.9,
+   "value": -0.9,
    "tags": [
     "STEADY"
    ],
@@ -1033,51 +1016,69 @@
    "handle": null,
    "position": 74,
    "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": -16,
-   "acceleration": -0.21,
-   "volatility": 1.34,
-   "momentum": -3.7,
+   "delta24h": 0,
+   "delta72h": -4,
+   "acceleration": -0.2,
+   "volatility": 1.33,
+   "momentum": -2.1,
    "estStars": 1,
-   "value": -3.7,
+   "value": -2.1,
    "tags": [
     "COILED"
    ],
    "isNew": false
   },
   {
-   "name": "Aaron Levie",
-   "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
+   "name": "Haseeb Qureshi",
+   "id": "4dd941d9-6394-54dc-a5e6-000ced3e7e62",
    "handle": null,
    "position": 72,
    "delta4h": 0,
-   "delta24h": -2,
-   "delta72h": -4,
-   "acceleration": 0.0,
-   "volatility": 0.8,
-   "momentum": -3.8,
+   "delta24h": 0,
+   "delta72h": -7,
+   "acceleration": 0.11,
+   "volatility": 3.02,
+   "momentum": -2.6,
    "estStars": 1,
-   "value": -3.8,
+   "value": -2.6,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Taiki Maeda",
+   "id": "e6bfeabf-85b7-59da-8235-19583d860cb6",
+   "handle": null,
+   "position": 64,
+   "delta4h": 0,
+   "delta24h": -2,
+   "delta72h": -1,
+   "acceleration": 0.14,
+   "volatility": 1.17,
+   "momentum": -3.6,
+   "estStars": 1,
+   "value": -3.6,
    "tags": [
     "COILED"
    ],
    "isNew": false
   },
   {
-   "name": "Murray Hill Guy",
-   "id": "ffff0019-d18f-575d-96f5-9d5883d9d09f",
+   "name": "Brian Chesky",
+   "id": "fabceff4-29ef-552e-838b-8faedb26415f",
    "handle": null,
-   "position": 41,
+   "position": 53,
    "delta4h": 0,
-   "delta24h": -2,
-   "delta72h": -6,
-   "acceleration": -0.05,
-   "volatility": 1.09,
-   "momentum": -4.3,
-   "estStars": 3,
-   "value": -1.4,
+   "delta24h": -1,
+   "delta72h": -8,
+   "acceleration": 0.11,
+   "volatility": 2.8,
+   "momentum": -3.9,
+   "estStars": 2,
+   "value": -1.9,
    "tags": [
-    "COILED"
+    "STEADY"
    ],
    "isNew": false
   },
@@ -1088,30 +1089,12 @@
    "position": 12,
    "delta4h": 0,
    "delta24h": -1,
-   "delta72h": 2,
+   "delta72h": 0,
    "acceleration": -0.3,
-   "volatility": 1.67,
-   "momentum": -4.4,
+   "volatility": 1.65,
+   "momentum": -4.3,
    "estStars": 5,
    "value": -0.9,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Bill Ackman",
-   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
-   "handle": null,
-   "position": 37,
-   "delta4h": -1,
-   "delta24h": 5,
-   "delta72h": 0,
-   "acceleration": -1.19,
-   "volatility": 1.51,
-   "momentum": -4.8,
-   "estStars": 3,
-   "value": -1.6,
    "tags": [
     "STEADY"
    ],
@@ -1124,10 +1107,10 @@
    "position": 1,
    "delta4h": 0,
    "delta24h": 0,
-   "delta72h": 3,
-   "acceleration": -0.72,
-   "volatility": 2.7,
-   "momentum": -5.6,
+   "delta72h": 1,
+   "acceleration": -0.7,
+   "volatility": 2.67,
+   "momentum": -5.5,
    "estStars": 8,
    "value": -0.7,
    "tags": [
@@ -1136,36 +1119,54 @@
    "isNew": false
   },
   {
-   "name": "Chamath Palihapitiya",
-   "id": "fcfe7273-3f57-5af1-be8e-3c2451af0cc9",
+   "name": "Murray Hill Guy",
+   "id": "ffff0019-d18f-575d-96f5-9d5883d9d09f",
    "handle": null,
-   "position": 33,
+   "position": 41,
    "delta4h": 0,
-   "delta24h": -4,
-   "delta72h": -11,
-   "acceleration": 0.26,
-   "volatility": 2.64,
-   "momentum": -7.6,
+   "delta24h": -3,
+   "delta72h": -6,
+   "acceleration": -0.05,
+   "volatility": 1.07,
+   "momentum": -5.8,
    "estStars": 3,
-   "value": -2.5,
+   "value": -1.9,
    "tags": [
-    "STEADY"
+    "COILED"
    ],
    "isNew": false
   },
   {
-   "name": "Vitalik Buterin",
-   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
+   "name": "Beff Jezos",
+   "id": "09a9e9d9-89ea-5b31-957c-ddb28f825466",
    "handle": null,
-   "position": 45,
+   "position": 43,
+   "delta4h": -1,
+   "delta24h": 3,
+   "delta72h": -6,
+   "acceleration": -0.86,
+   "volatility": 1.35,
+   "momentum": -6.3,
+   "estStars": 3,
+   "value": -2.1,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "DJ Akademiks",
+   "id": "d9bb6bf0-5dfa-5a03-b8c0-b804e4c38db0",
+   "handle": null,
+   "position": 17,
    "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": 6,
-   "acceleration": -1.0,
-   "volatility": 2.41,
-   "momentum": -7.9,
-   "estStars": 2,
-   "value": -4.0,
+   "delta24h": -5,
+   "delta72h": -8,
+   "acceleration": 0.52,
+   "volatility": 1.65,
+   "momentum": -7.1,
+   "estStars": 4,
+   "value": -1.8,
    "tags": [
     "STEADY"
    ],
@@ -1175,15 +1176,15 @@
    "name": "Jynxzi",
    "id": "cef94554-c546-580a-b1ce-41a693dd362c",
    "handle": null,
-   "position": 32,
+   "position": 33,
    "delta4h": 0,
-   "delta24h": -1,
-   "delta72h": 17,
-   "acceleration": -0.72,
-   "volatility": 4.16,
-   "momentum": -8.5,
+   "delta24h": -2,
+   "delta72h": 19,
+   "acceleration": -0.7,
+   "volatility": 4.11,
+   "momentum": -9.9,
    "estStars": 3,
-   "value": -2.8,
+   "value": -3.3,
    "tags": [
     "STEADY"
    ],
@@ -1195,105 +1196,33 @@
    "handle": null,
    "position": 49,
    "delta4h": 0,
-   "delta24h": -4,
-   "delta72h": -3,
-   "acceleration": -0.26,
-   "volatility": 1.87,
-   "momentum": -8.9,
+   "delta24h": -5,
+   "delta72h": -5,
+   "acceleration": -0.25,
+   "volatility": 1.85,
+   "momentum": -10.3,
    "estStars": 2,
-   "value": -4.5,
+   "value": -5.2,
    "tags": [
     "STEADY"
    ],
    "isNew": false
   },
   {
-   "name": "Paul Graham",
-   "id": "84f5d0b9-8ca5-5490-a7e9-525e7cb248c4",
+   "name": "Pat McAfee",
+   "id": "a65b356a-1f71-589f-b12e-08d278462b30",
    "handle": null,
-   "position": 58,
+   "position": 4,
    "delta4h": -1,
-   "delta24h": 3,
-   "delta72h": -11,
-   "acceleration": -1.51,
-   "volatility": 1.83,
-   "momentum": -9.4,
-   "estStars": 2,
-   "value": -4.7,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "IShowSpeed",
-   "id": "ba610970-8b9e-5959-9d6a-d0a6eb6be4a4",
-   "handle": null,
-   "position": 5,
-   "delta4h": -1,
-   "delta24h": 1,
-   "delta72h": 19,
-   "acceleration": -1.12,
-   "volatility": 0.85,
-   "momentum": -9.8,
-   "estStars": 6,
-   "value": -1.6,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": -0.98,
+   "volatility": 0.67,
+   "momentum": -10.6,
+   "estStars": 7,
+   "value": -1.5,
    "tags": [
     "FADE"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Valkyrae",
-   "id": "caa50781-199f-53f7-a8cb-81d2e40970d3",
-   "handle": null,
-   "position": 15,
-   "delta4h": 0,
-   "delta24h": -6,
-   "delta72h": -8,
-   "acceleration": 0.0,
-   "volatility": 1.07,
-   "momentum": -10.1,
-   "estStars": 5,
-   "value": -2.0,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Michael Saylor",
-   "id": "7af29611-39c9-5c27-8eb8-da2594aaf3d9",
-   "handle": null,
-   "position": 21,
-   "delta4h": -1,
-   "delta24h": 2,
-   "delta72h": 7,
-   "acceleration": -0.86,
-   "volatility": 4.23,
-   "momentum": -10.7,
-   "estStars": 4,
-   "value": -2.7,
-   "tags": [
-    "FADE"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Jack Butcher",
-   "id": "8db9fff2-8944-5571-8da8-343023d5cf27",
-   "handle": null,
-   "position": 65,
-   "delta4h": -1,
-   "delta24h": 1,
-   "delta72h": -2,
-   "acceleration": -0.74,
-   "volatility": 3.48,
-   "momentum": -10.9,
-   "estStars": 1,
-   "value": -10.9,
-   "tags": [
-    "STEADY"
    ],
    "isNew": false
   },
@@ -1304,9 +1233,9 @@
    "position": 22,
    "delta4h": 0,
    "delta24h": -6,
-   "delta72h": -12,
+   "delta72h": -9,
    "acceleration": -0.07,
-   "volatility": 1.92,
+   "volatility": 1.9,
    "momentum": -11.2,
    "estStars": 4,
    "value": -2.8,
@@ -1316,36 +1245,54 @@
    "isNew": false
   },
   {
-   "name": "DJ Akademiks",
-   "id": "d9bb6bf0-5dfa-5a03-b8c0-b804e4c38db0",
+   "name": "Chamath Palihapitiya",
+   "id": "fcfe7273-3f57-5af1-be8e-3c2451af0cc9",
    "handle": null,
-   "position": 18,
-   "delta4h": 0,
-   "delta24h": -8,
+   "position": 32,
+   "delta4h": -1,
+   "delta24h": 0,
    "delta72h": -12,
-   "acceleration": 0.53,
-   "volatility": 1.67,
-   "momentum": -11.5,
-   "estStars": 4,
-   "value": -2.9,
+   "acceleration": -0.75,
+   "volatility": 2.61,
+   "momentum": -11.6,
+   "estStars": 3,
+   "value": -3.9,
    "tags": [
     "STEADY"
    ],
    "isNew": false
   },
   {
-   "name": "AlexFinn",
-   "id": "d6a7169f-2d9e-50a3-99ba-617d6cc148a4",
+   "name": "Brian Armstrong",
+   "id": "5585b9d2-6413-541d-8833-4f0ecfe625da",
    "handle": null,
-   "position": 43,
-   "delta4h": 0,
-   "delta24h": -6,
-   "delta72h": -13,
-   "acceleration": 0.02,
-   "volatility": 2.89,
+   "position": 51,
+   "delta4h": -1,
+   "delta24h": 0,
+   "delta72h": 6,
+   "acceleration": -0.98,
+   "volatility": 1.9,
    "momentum": -11.8,
-   "estStars": 3,
-   "value": -3.9,
+   "estStars": 2,
+   "value": -5.9,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Balaji",
+   "id": "2c8b06ca-002a-534c-94f5-f027634f671e",
+   "handle": null,
+   "position": 71,
+   "delta4h": -1,
+   "delta24h": -1,
+   "delta72h": 0,
+   "acceleration": -1.02,
+   "volatility": 1.55,
+   "momentum": -13.1,
+   "estStars": 1,
+   "value": -13.1,
    "tags": [
     "STEADY"
    ],
@@ -1357,13 +1304,13 @@
    "handle": null,
    "position": 40,
    "delta4h": 0,
-   "delta24h": -2,
+   "delta24h": -3,
    "delta72h": -6,
-   "acceleration": -0.84,
-   "volatility": 5.63,
-   "momentum": -12.0,
+   "acceleration": -0.82,
+   "volatility": 5.57,
+   "momentum": -13.3,
    "estStars": 3,
-   "value": -4.0,
+   "value": -4.4,
    "tags": [
     "STEADY"
    ],
@@ -1373,17 +1320,35 @@
    "name": "David Sacks",
    "id": "bce70ac1-7c16-55e2-a249-b0619ac9a0fe",
    "handle": null,
-   "position": 61,
+   "position": 62,
    "delta4h": 0,
-   "delta24h": -8,
-   "delta72h": -13,
-   "acceleration": 1.0,
-   "volatility": 4.28,
-   "momentum": -12.3,
+   "delta24h": -9,
+   "delta72h": -14,
+   "acceleration": 0.98,
+   "volatility": 4.23,
+   "momentum": -13.8,
    "estStars": 2,
-   "value": -6.2,
+   "value": -6.9,
    "tags": [
     "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Jason",
+   "id": "40fb0ea1-1e57-5a12-bf4c-a09f53a6d385",
+   "handle": null,
+   "position": 45,
+   "delta4h": -1,
+   "delta24h": -2,
+   "delta72h": -3,
+   "acceleration": -1.09,
+   "volatility": 1.08,
+   "momentum": -14.4,
+   "estStars": 2,
+   "value": -7.2,
+   "tags": [
+    "COILED"
    ],
    "isNew": false
   },
@@ -1391,35 +1356,17 @@
    "name": "Marques Brownlee",
    "id": "02ff07d3-a15c-533a-b0c0-9e628761218a",
    "handle": null,
-   "position": 6,
+   "position": 7,
    "delta4h": -1,
    "delta24h": -4,
-   "delta72h": -4,
-   "acceleration": -1.07,
+   "delta72h": -6,
+   "acceleration": -1.05,
    "volatility": 0.77,
-   "momentum": -17.1,
+   "momentum": -17.0,
    "estStars": 6,
-   "value": -2.9,
+   "value": -2.8,
    "tags": [
     "FADE"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Roon",
-   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
-   "handle": null,
-   "position": 56,
-   "delta4h": -2,
-   "delta24h": 0,
-   "delta72h": -15,
-   "acceleration": -1.74,
-   "volatility": 1.66,
-   "momentum": -20.6,
-   "estStars": 2,
-   "value": -10.3,
-   "tags": [
-    "STEADY"
    ],
    "isNew": false
   },
@@ -1427,53 +1374,107 @@
    "name": "Mark Rober",
    "id": "6a2f6385-3e29-5994-817e-d29b703cdf3a",
    "handle": null,
-   "position": 29,
-   "delta4h": -2,
-   "delta24h": -1,
-   "delta72h": 0,
-   "acceleration": -1.91,
-   "volatility": 0.92,
-   "momentum": -22.1,
-   "estStars": 3,
-   "value": -7.4,
-   "tags": [
-    "FADE"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "David Senra",
-   "id": "0682efbd-2cc0-541d-903f-0fb117295a93",
-   "handle": null,
    "position": 28,
    "delta4h": -2,
-   "delta24h": -1,
-   "delta72h": -7,
-   "acceleration": -1.98,
-   "volatility": 1.19,
-   "momentum": -22.6,
+   "delta24h": -2,
+   "delta72h": 0,
+   "acceleration": -1.86,
+   "volatility": 0.95,
+   "momentum": -23.4,
    "estStars": 4,
-   "value": -5.7,
+   "value": -5.8,
    "tags": [
     "FADE"
    ],
    "isNew": false
   },
   {
-   "name": "Grimes",
-   "id": "d32838a4-599d-5c61-adec-f7580eb603cd",
+   "name": "Threadguy",
+   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
    "handle": null,
-   "position": 31,
-   "delta4h": -1,
-   "delta24h": -9,
-   "delta72h": -12,
-   "acceleration": -0.98,
-   "volatility": 0.98,
-   "momentum": -24.4,
+   "position": 30,
+   "delta4h": -3,
+   "delta24h": 5,
+   "delta72h": 9,
+   "acceleration": -2.89,
+   "volatility": 1.54,
+   "momentum": -23.6,
    "estStars": 3,
-   "value": -8.1,
+   "value": -7.9,
    "tags": [
     "FADE"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Aaron Levie",
+   "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
+   "handle": null,
+   "position": 73,
+   "delta4h": -2,
+   "delta24h": -2,
+   "delta72h": -5,
+   "acceleration": -2.0,
+   "volatility": 0.84,
+   "momentum": -23.8,
+   "estStars": 1,
+   "value": -23.8,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Tim Dillon",
+   "id": "fbd10f4e-634e-53c1-8dba-5c50f8636286",
+   "handle": null,
+   "position": 61,
+   "delta4h": -3,
+   "delta24h": -3,
+   "delta72h": -5,
+   "acceleration": -3.0,
+   "volatility": 1.0,
+   "momentum": -35.5,
+   "estStars": 2,
+   "value": -17.8,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Valkyrae",
+   "id": "caa50781-199f-53f7-a8cb-81d2e40970d3",
+   "handle": null,
+   "position": 21,
+   "delta4h": -2,
+   "delta24h": -11,
+   "delta72h": -15,
+   "acceleration": -2.0,
+   "volatility": 1.09,
+   "momentum": -37.6,
+   "estStars": 4,
+   "value": -9.4,
+   "tags": [
+    "FADE"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Vlad Tenev",
+   "id": "79c190af-06a7-5afa-a7b6-094bfcd0f80b",
+   "handle": null,
+   "position": 68,
+   "delta4h": -3,
+   "delta24h": -5,
+   "delta72h": -10,
+   "acceleration": -3.07,
+   "volatility": 1.32,
+   "momentum": -39.1,
+   "estStars": 1,
+   "value": -39.1,
+   "tags": [
+    "STEADY"
    ],
    "isNew": false
   },
@@ -1482,14 +1483,14 @@
    "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
    "handle": null,
    "position": 55,
-   "delta4h": 1,
+   "delta4h": 0,
    "delta24h": -34,
-   "delta72h": -32,
-   "acceleration": 0.56,
-   "volatility": 6.34,
-   "momentum": -49.1,
+   "delta72h": -34,
+   "acceleration": -0.45,
+   "volatility": 6.27,
+   "momentum": -59.1,
    "estStars": 2,
-   "value": -24.6,
+   "value": -29.6,
    "tags": [
     "STEADY"
    ],
@@ -1500,140 +1501,140 @@
   "balanced": {
    "picks": [
     {
-     "name": "Threadguy",
-     "estStars": 4,
-     "momentum": 31.1,
+     "name": "Cobie",
+     "estStars": 1,
+     "momentum": 34.2,
      "tags": [
       "SURGING"
      ]
     },
     {
-     "name": "Cobie",
+     "name": "Andy",
      "estStars": 1,
-     "momentum": 7.5,
+     "momentum": 11.6,
      "tags": [
       "SLEEPER"
      ]
     },
     {
-     "name": "greg",
-     "estStars": 3,
-     "momentum": 17.2,
-     "tags": [
-      "SLEEPER"
-     ]
-    },
-    {
-     "name": "Vlad Tenev",
-     "estStars": 1,
-     "momentum": 5.6,
-     "tags": [
-      "SLEEPER"
-     ]
-    },
-    {
-     "name": "Tim Dillon",
+     "name": "Palmer Luckey",
      "estStars": 2,
-     "momentum": 10.7,
+     "momentum": 22.0,
+     "tags": [
+      "SLEEPER"
+     ]
+    },
+    {
+     "name": "Flood",
+     "estStars": 2,
+     "momentum": 19.9,
+     "tags": [
+      "SLEEPER"
+     ]
+    },
+    {
+     "name": "xQc",
+     "estStars": 1,
+     "momentum": 7.6,
      "tags": [
       "SLEEPER"
      ]
     }
    ],
-   "starsUsed": 11,
-   "projectedMomentum": 72.1
+   "starsUsed": 7,
+   "projectedMomentum": 95.3
   },
   "sleeperHeavy": {
    "picks": [
     {
-     "name": "Cobie",
+     "name": "Andy",
      "estStars": 1,
-     "momentum": 7.5,
+     "momentum": 11.6,
      "tags": [
       "SLEEPER"
      ]
     },
     {
-     "name": "greg",
-     "estStars": 3,
-     "momentum": 17.2,
-     "tags": [
-      "SLEEPER"
-     ]
-    },
-    {
-     "name": "Vlad Tenev",
-     "estStars": 1,
-     "momentum": 5.6,
-     "tags": [
-      "SLEEPER"
-     ]
-    },
-    {
-     "name": "Tim Dillon",
+     "name": "Palmer Luckey",
      "estStars": 2,
-     "momentum": 10.7,
+     "momentum": 22.0,
      "tags": [
       "SLEEPER"
      ]
     },
     {
-     "name": "Ansem",
-     "estStars": 3,
-     "momentum": 13.5,
+     "name": "Flood",
+     "estStars": 2,
+     "momentum": 19.9,
+     "tags": [
+      "SLEEPER"
+     ]
+    },
+    {
+     "name": "xQc",
+     "estStars": 1,
+     "momentum": 7.6,
+     "tags": [
+      "SLEEPER"
+     ]
+    },
+    {
+     "name": "Jack Butcher",
+     "estStars": 1,
+     "momentum": 6.1,
      "tags": [
       "SLEEPER"
      ]
     }
    ],
-   "starsUsed": 10,
-   "projectedMomentum": 54.5
+   "starsUsed": 7,
+   "projectedMomentum": 67.2
   },
   "contrarian": {
    "picks": [
     {
-     "name": "Roon",
+     "name": "Threadguy",
+     "estStars": 3,
+     "momentum": -23.6,
+     "tags": [
+      "FADE"
+     ]
+    },
+    {
+     "name": "Tim Dillon",
      "estStars": 2,
-     "momentum": -20.6,
+     "momentum": -35.5,
+     "tags": [
+      "STEADY"
+     ]
+    },
+    {
+     "name": "Vlad Tenev",
+     "estStars": 1,
+     "momentum": -39.1,
      "tags": [
       "STEADY"
      ]
     },
     {
      "name": "Mark Rober",
-     "estStars": 3,
-     "momentum": -22.1,
-     "tags": [
-      "FADE"
-     ]
-    },
-    {
-     "name": "David Senra",
      "estStars": 4,
-     "momentum": -22.6,
+     "momentum": -23.4,
      "tags": [
       "FADE"
      ]
     },
     {
-     "name": "Bill Ackman",
-     "estStars": 3,
-     "momentum": -4.8,
-     "tags": [
-      "STEADY"
-     ]
-    },
-    {
-     "name": "Paul Graham",
-     "estStars": 2,
-     "momentum": -9.4,
+     "name": "Aaron Levie",
+     "estStars": 1,
+     "momentum": -23.8,
      "tags": [
       "STEADY"
      ]
     }
    ],
-   "starsUsed": 14,
-   "projectedMomentum": -79.5
+   "starsUsed": 11,
+   "projectedMomentum": -145.4
   }
  },
  "disclaimer": "Scores are derived from Motion's public leaderboard (positions + 4-hour rank deltas). Star costs are estimated from rank, not the real card values. Nothing here is insider information."
