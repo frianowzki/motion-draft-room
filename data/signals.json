@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T22:59:48.182169Z",
- "snapshotCount": 61,
+ "generatedAt": "2026-12-17T05:38:36.795033Z",
+ "snapshotCount": 62,
  "firstSnapshot": "2026-11-15T20:18:34.118961Z",
- "latestSnapshot": "2026-12-16T22:59:48.063461Z",
- "dataAsOf": "2026-12-16T20:00:00Z",
+ "latestSnapshot": "2026-12-17T05:38:36.731712Z",
+ "dataAsOf": "2026-12-17T04:00:00Z",
  "slotTimes": [
   "2026-11-15T20:00:00Z",
   "2026-11-16T04:00:00Z",
@@ -65,7 +65,8 @@
   "2026-12-15T04:00:00Z",
   "2026-12-16T00:00:00Z",
   "2026-12-16T12:00:00Z",
-  "2026-12-16T20:00:00Z"
+  "2026-12-16T20:00:00Z",
+  "2026-12-17T04:00:00Z"
  ],
  "source": "motion-official",
  "starsCap": 32,
@@ -98,8 +99,8 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.5,
-   "volatility": 1.55,
+   "acceleration": 0.49,
+   "volatility": 1.54,
    "momentum": 0.4,
    "estStars": 8,
    "value": 0.1,
@@ -116,9 +117,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.35,
+   "acceleration": 0.34,
    "volatility": 1.14,
-   "momentum": 0.3,
+   "momentum": 0.2,
    "estStars": 8,
    "value": 0.0,
    "tags": [
@@ -135,7 +136,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.23,
-   "volatility": 0.76,
+   "volatility": 0.75,
    "momentum": 0.2,
    "estStars": 8,
    "value": 0.0,
@@ -152,9 +153,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.5,
-   "volatility": 1.94,
-   "momentum": 0.1,
+   "acceleration": 0.49,
+   "volatility": 1.92,
+   "momentum": 0.0,
    "estStars": 8,
    "value": 0.0,
    "tags": [
@@ -171,26 +172,8 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.13,
-   "volatility": 0.56,
+   "volatility": 0.55,
    "momentum": -0.0,
-   "estStars": 8,
-   "value": -0.0,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Mark Rober",
-   "id": "6a2f6385-3e29-5994-817e-d29b703cdf3a",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.17,
-   "volatility": 0.83,
-   "momentum": -0.1,
    "estStars": 8,
    "value": -0.0,
    "tags": [
@@ -207,8 +190,44 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.07,
-   "volatility": 0.36,
+   "volatility": 0.35,
    "momentum": -0.1,
+   "estStars": 8,
+   "value": -0.0,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Zohran Mamdani",
+   "id": "d59b284b-deca-5612-996e-0f3c2aae3ec1",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.07,
+   "volatility": 0.53,
+   "momentum": -0.2,
+   "estStars": 8,
+   "value": -0.0,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Mark Rober",
+   "id": "6a2f6385-3e29-5994-817e-d29b703cdf3a",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.16,
+   "volatility": 0.83,
+   "momentum": -0.2,
    "estStars": 8,
    "value": -0.0,
    "tags": [
@@ -253,24 +272,6 @@
    "isNew": false
   },
   {
-   "name": "Zohran Mamdani",
-   "id": "d59b284b-deca-5612-996e-0f3c2aae3ec1",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.07,
-   "volatility": 0.54,
-   "momentum": -0.3,
-   "estStars": 8,
-   "value": -0.0,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
    "name": "David Sacks",
    "id": "bce70ac1-7c16-55e2-a249-b0619ac9a0fe",
    "handle": null,
@@ -278,8 +279,8 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.87,
-   "volatility": 3.85,
+   "acceleration": 0.85,
+   "volatility": 3.82,
    "momentum": -0.4,
    "estStars": 8,
    "value": -0.1,
@@ -296,8 +297,8 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.12,
-   "volatility": 0.85,
+   "acceleration": 0.11,
+   "volatility": 0.84,
    "momentum": -0.4,
    "estStars": 8,
    "value": -0.1,
@@ -333,7 +334,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.02,
-   "volatility": 0.56,
+   "volatility": 0.55,
    "momentum": -0.5,
    "estStars": 8,
    "value": -0.1,
@@ -351,7 +352,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.08,
-   "volatility": 0.8,
+   "volatility": 0.79,
    "momentum": -0.5,
    "estStars": 8,
    "value": -0.1,
@@ -369,7 +370,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.03,
-   "volatility": 0.6,
+   "volatility": 0.59,
    "momentum": -0.5,
    "estStars": 8,
    "value": -0.1,
@@ -405,25 +406,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.23,
-   "volatility": 1.42,
-   "momentum": -0.5,
-   "estStars": 8,
-   "value": -0.1,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Flood",
-   "id": "4b981eac-57ce-58c4-b4ab-823ef777c37c",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.17,
-   "volatility": 1.23,
+   "volatility": 1.41,
    "momentum": -0.5,
    "estStars": 8,
    "value": -0.1,
@@ -441,7 +424,25 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.02,
-   "volatility": 0.64,
+   "volatility": 0.63,
+   "momentum": -0.6,
+   "estStars": 8,
+   "value": -0.1,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Grimes",
+   "id": "d32838a4-599d-5c61-adec-f7580eb603cd",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.05,
+   "volatility": 0.85,
    "momentum": -0.6,
    "estStars": 8,
    "value": -0.1,
@@ -459,7 +460,25 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.15,
-   "volatility": 1.17,
+   "volatility": 1.16,
+   "momentum": -0.6,
+   "estStars": 8,
+   "value": -0.1,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Flood",
+   "id": "4b981eac-57ce-58c4-b4ab-823ef777c37c",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.16,
+   "volatility": 1.22,
    "momentum": -0.6,
    "estStars": 8,
    "value": -0.1,
@@ -477,48 +496,12 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.18,
-   "volatility": 1.41,
+   "volatility": 1.4,
    "momentum": -0.7,
    "estStars": 8,
    "value": -0.1,
    "tags": [
     "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Grimes",
-   "id": "d32838a4-599d-5c61-adec-f7580eb603cd",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.05,
-   "volatility": 0.86,
-   "momentum": -0.7,
-   "estStars": 8,
-   "value": -0.1,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Mert Mumtaz",
-   "id": "6521f8d8-0d44-55cc-a6cf-c48b0d66c8aa",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.22,
-   "volatility": 1.6,
-   "momentum": -0.7,
-   "estStars": 8,
-   "value": -0.1,
-   "tags": [
-    "STEADY"
    ],
    "isNew": false
   },
@@ -531,7 +514,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.08,
-   "volatility": 1.01,
+   "volatility": 1.0,
    "momentum": -0.7,
    "estStars": 8,
    "value": -0.1,
@@ -567,7 +550,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.05,
-   "volatility": 0.97,
+   "volatility": 0.96,
    "momentum": -0.8,
    "estStars": 8,
    "value": -0.1,
@@ -585,30 +568,12 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.13,
-   "volatility": 1.34,
+   "volatility": 1.33,
    "momentum": -0.8,
    "estStars": 8,
    "value": -0.1,
    "tags": [
     "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Ludwig",
-   "id": "b53942ba-71a6-5169-a79b-6fda7b52674f",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.17,
-   "volatility": 1.53,
-   "momentum": -0.8,
-   "estStars": 8,
-   "value": -0.1,
-   "tags": [
-    "STEADY"
    ],
    "isNew": false
   },
@@ -631,6 +596,24 @@
    "isNew": false
   },
   {
+   "name": "Mert Mumtaz",
+   "id": "6521f8d8-0d44-55cc-a6cf-c48b0d66c8aa",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.21,
+   "volatility": 1.59,
+   "momentum": -0.8,
+   "estStars": 8,
+   "value": -0.1,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
    "name": "Aaron Levie",
    "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
    "handle": null,
@@ -639,7 +622,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.0,
-   "volatility": 0.77,
+   "volatility": 0.76,
    "momentum": -0.8,
    "estStars": 8,
    "value": -0.1,
@@ -657,7 +640,61 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.03,
-   "volatility": 0.77,
+   "volatility": 0.76,
+   "momentum": -0.9,
+   "estStars": 8,
+   "value": -0.1,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "David Senra",
+   "id": "0682efbd-2cc0-541d-903f-0fb117295a93",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.02,
+   "volatility": 1.02,
+   "momentum": -0.9,
+   "estStars": 8,
+   "value": -0.1,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Ludwig",
+   "id": "b53942ba-71a6-5169-a79b-6fda7b52674f",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.16,
+   "volatility": 1.52,
+   "momentum": -0.9,
+   "estStars": 8,
+   "value": -0.1,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Murray Hill Guy",
+   "id": "ffff0019-d18f-575d-96f5-9d5883d9d09f",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.03,
+   "volatility": 1.06,
    "momentum": -0.9,
    "estStars": 8,
    "value": -0.1,
@@ -675,7 +712,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.05,
-   "volatility": 1.08,
+   "volatility": 1.07,
    "momentum": -0.9,
    "estStars": 8,
    "value": -0.1,
@@ -703,42 +740,6 @@
    "isNew": false
   },
   {
-   "name": "David Senra",
-   "id": "0682efbd-2cc0-541d-903f-0fb117295a93",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.02,
-   "volatility": 1.03,
-   "momentum": -1.0,
-   "estStars": 8,
-   "value": -0.1,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Murray Hill Guy",
-   "id": "ffff0019-d18f-575d-96f5-9d5883d9d09f",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.03,
-   "volatility": 1.07,
-   "momentum": -1.0,
-   "estStars": 8,
-   "value": -0.1,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
    "name": "xQc",
    "id": "36b225ea-f6fa-5426-bd03-8502b20aab40",
    "handle": null,
@@ -747,7 +748,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.13,
-   "volatility": 1.66,
+   "volatility": 1.65,
    "momentum": -1.1,
    "estStars": 8,
    "value": -0.1,
@@ -765,7 +766,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.05,
-   "volatility": 0.95,
+   "volatility": 0.94,
    "momentum": -1.1,
    "estStars": 8,
    "value": -0.1,
@@ -782,8 +783,8 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.17,
-   "volatility": 1.8,
+   "acceleration": 0.16,
+   "volatility": 1.79,
    "momentum": -1.1,
    "estStars": 8,
    "value": -0.1,
@@ -801,7 +802,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.07,
-   "volatility": 0.85,
+   "volatility": 0.84,
    "momentum": -1.1,
    "estStars": 8,
    "value": -0.1,
@@ -819,7 +820,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.05,
-   "volatility": 1.41,
+   "volatility": 1.4,
    "momentum": -1.2,
    "estStars": 8,
    "value": -0.1,
@@ -837,7 +838,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.05,
-   "volatility": 1.02,
+   "volatility": 1.01,
    "momentum": -1.2,
    "estStars": 8,
    "value": -0.1,
@@ -855,7 +856,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.02,
-   "volatility": 1.14,
+   "volatility": 1.13,
    "momentum": -1.2,
    "estStars": 8,
    "value": -0.1,
@@ -873,10 +874,28 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.07,
-   "volatility": 0.94,
+   "volatility": 0.93,
    "momentum": -1.2,
    "estStars": 8,
    "value": -0.1,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Dave Portnoy",
+   "id": "5aff38c9-c6fc-55ac-a40b-125579b540ad",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": -0.16,
+   "volatility": 0.7,
+   "momentum": -1.3,
+   "estStars": 8,
+   "value": -0.2,
    "tags": [
     "COILED"
    ],
@@ -891,26 +910,8 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.03,
-   "volatility": 1.44,
+   "volatility": 1.43,
    "momentum": -1.3,
-   "estStars": 8,
-   "value": -0.2,
-   "tags": [
-    "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Dave Portnoy",
-   "id": "5aff38c9-c6fc-55ac-a40b-125579b540ad",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": -0.17,
-   "volatility": 0.71,
-   "momentum": -1.4,
    "estStars": 8,
    "value": -0.2,
    "tags": [
@@ -927,7 +928,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.05,
-   "volatility": 1.63,
+   "volatility": 1.62,
    "momentum": -1.4,
    "estStars": 8,
    "value": -0.2,
@@ -945,7 +946,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.0,
-   "volatility": 1.38,
+   "volatility": 1.37,
    "momentum": -1.4,
    "estStars": 8,
    "value": -0.2,
@@ -963,12 +964,30 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.1,
-   "volatility": 1.14,
+   "volatility": 1.13,
    "momentum": -1.5,
    "estStars": 8,
    "value": -0.2,
    "tags": [
     "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Chamath Palihapitiya",
+   "id": "fcfe7273-3f57-5af1-be8e-3c2451af0cc9",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.18,
+   "volatility": 2.25,
+   "momentum": -1.5,
+   "estStars": 8,
+   "value": -0.2,
+   "tags": [
+    "STEADY"
    ],
    "isNew": false
   },
@@ -981,7 +1000,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.03,
-   "volatility": 1.35,
+   "volatility": 1.34,
    "momentum": -1.5,
    "estStars": 8,
    "value": -0.2,
@@ -999,7 +1018,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.07,
-   "volatility": 1.32,
+   "volatility": 1.31,
    "momentum": -1.6,
    "estStars": 8,
    "value": -0.2,
@@ -1009,20 +1028,20 @@
    "isNew": false
   },
   {
-   "name": "Chamath Palihapitiya",
-   "id": "fcfe7273-3f57-5af1-be8e-3c2451af0cc9",
+   "name": "PlaqueBoyMax",
+   "id": "1dfe081d-34c2-5933-99c9-9485383aa144",
    "handle": null,
    "position": 0,
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": 0.18,
-   "volatility": 2.27,
+   "acceleration": -0.07,
+   "volatility": 1.35,
    "momentum": -1.6,
    "estStars": 8,
    "value": -0.2,
    "tags": [
-    "STEADY"
+    "COILED"
    ],
    "isNew": false
   },
@@ -1035,8 +1054,26 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.07,
-   "volatility": 1.32,
+   "volatility": 1.31,
    "momentum": -1.6,
+   "estStars": 8,
+   "value": -0.2,
+   "tags": [
+    "COILED"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Shams Charania",
+   "id": "137bb9b6-0dac-5b88-9c1c-5e6b3e3e6905",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": -0.11,
+   "volatility": 1.26,
+   "momentum": -1.7,
    "estStars": 8,
    "value": -0.2,
    "tags": [
@@ -1053,30 +1090,12 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.02,
-   "volatility": 1.64,
+   "volatility": 1.63,
    "momentum": -1.7,
    "estStars": 8,
    "value": -0.2,
    "tags": [
     "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "PlaqueBoyMax",
-   "id": "1dfe081d-34c2-5933-99c9-9485383aa144",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": -0.07,
-   "volatility": 1.37,
-   "momentum": -1.7,
-   "estStars": 8,
-   "value": -0.2,
-   "tags": [
-    "COILED"
    ],
    "isNew": false
   },
@@ -1089,30 +1108,12 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.23,
-   "volatility": 2.65,
+   "volatility": 2.62,
    "momentum": -1.7,
    "estStars": 8,
    "value": -0.2,
    "tags": [
     "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Shams Charania",
-   "id": "137bb9b6-0dac-5b88-9c1c-5e6b3e3e6905",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": -0.12,
-   "volatility": 1.27,
-   "momentum": -1.8,
-   "estStars": 8,
-   "value": -0.2,
-   "tags": [
-    "COILED"
    ],
    "isNew": false
   },
@@ -1124,9 +1125,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.12,
-   "volatility": 1.28,
-   "momentum": -1.8,
+   "acceleration": -0.11,
+   "volatility": 1.27,
+   "momentum": -1.7,
    "estStars": 8,
    "value": -0.2,
    "tags": [
@@ -1161,7 +1162,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.3,
-   "volatility": 0.91,
+   "volatility": 0.9,
    "momentum": -2.1,
    "estStars": 8,
    "value": -0.3,
@@ -1179,7 +1180,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.08,
-   "volatility": 2.41,
+   "volatility": 2.39,
    "momentum": -2.1,
    "estStars": 8,
    "value": -0.3,
@@ -1197,7 +1198,25 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.07,
-   "volatility": 2.61,
+   "volatility": 2.59,
+   "momentum": -2.3,
+   "estStars": 8,
+   "value": -0.3,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Jack Butcher",
+   "id": "8db9fff2-8944-5571-8da8-343023d5cf27",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": 0.15,
+   "volatility": 2.94,
    "momentum": -2.3,
    "estStars": 8,
    "value": -0.3,
@@ -1215,30 +1234,12 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.25,
-   "volatility": 1.44,
+   "volatility": 1.43,
    "momentum": -2.4,
    "estStars": 8,
    "value": -0.3,
    "tags": [
     "COILED"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Jack Butcher",
-   "id": "8db9fff2-8944-5571-8da8-343023d5cf27",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": 0.15,
-   "volatility": 2.97,
-   "momentum": -2.4,
-   "estStars": 8,
-   "value": -0.3,
-   "tags": [
-    "STEADY"
    ],
    "isNew": false
   },
@@ -1251,7 +1252,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.08,
-   "volatility": 2.07,
+   "volatility": 2.06,
    "momentum": -2.4,
    "estStars": 8,
    "value": -0.3,
@@ -1269,7 +1270,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.03,
-   "volatility": 2.48,
+   "volatility": 2.46,
    "momentum": -2.6,
    "estStars": 8,
    "value": -0.3,
@@ -1287,8 +1288,8 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.25,
-   "volatility": 1.66,
-   "momentum": -2.7,
+   "volatility": 1.64,
+   "momentum": -2.6,
    "estStars": 8,
    "value": -0.3,
    "tags": [
@@ -1305,7 +1306,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.18,
-   "volatility": 2.17,
+   "volatility": 2.15,
    "momentum": -2.9,
    "estStars": 8,
    "value": -0.4,
@@ -1323,8 +1324,8 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": -0.1,
-   "volatility": 2.57,
-   "momentum": -3.0,
+   "volatility": 2.54,
+   "momentum": -2.9,
    "estStars": 8,
    "value": -0.4,
    "tags": [
@@ -1340,9 +1341,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.35,
-   "volatility": 1.57,
-   "momentum": -3.0,
+   "acceleration": -0.34,
+   "volatility": 1.55,
+   "momentum": -2.9,
    "estStars": 8,
    "value": -0.4,
    "tags": [
@@ -1358,9 +1359,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.27,
-   "volatility": 1.87,
-   "momentum": -3.0,
+   "acceleration": -0.26,
+   "volatility": 1.86,
+   "momentum": -2.9,
    "estStars": 8,
    "value": -0.4,
    "tags": [
@@ -1377,7 +1378,7 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.1,
-   "volatility": 3.6,
+   "volatility": 3.57,
    "momentum": -3.2,
    "estStars": 8,
    "value": -0.4,
@@ -1394,11 +1395,29 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.27,
-   "volatility": 2.19,
-   "momentum": -3.3,
+   "acceleration": -0.26,
+   "volatility": 2.18,
+   "momentum": -3.2,
    "estStars": 8,
    "value": -0.4,
+   "tags": [
+    "STEADY"
+   ],
+   "isNew": false
+  },
+  {
+   "name": "Druski",
+   "id": "cb65f56b-7b30-58fc-b456-0767e1db9ff3",
+   "handle": null,
+   "position": 0,
+   "delta4h": 0,
+   "delta24h": 0,
+   "delta72h": 0,
+   "acceleration": -0.51,
+   "volatility": 2.3,
+   "momentum": -4.3,
+   "estStars": 8,
+   "value": -0.5,
    "tags": [
     "STEADY"
    ],
@@ -1413,28 +1432,10 @@
    "delta24h": 0,
    "delta72h": 0,
    "acceleration": 0.03,
-   "volatility": 4.42,
+   "volatility": 4.38,
    "momentum": -4.3,
    "estStars": 8,
    "value": -0.5,
-   "tags": [
-    "STEADY"
-   ],
-   "isNew": false
-  },
-  {
-   "name": "Druski",
-   "id": "cb65f56b-7b30-58fc-b456-0767e1db9ff3",
-   "handle": null,
-   "position": 0,
-   "delta4h": 0,
-   "delta24h": 0,
-   "delta72h": 0,
-   "acceleration": -0.52,
-   "volatility": 2.32,
-   "momentum": -4.4,
-   "estStars": 8,
-   "value": -0.6,
    "tags": [
     "STEADY"
    ],
@@ -1448,11 +1449,11 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.77,
-   "volatility": 2.09,
-   "momentum": -5.2,
+   "acceleration": -0.75,
+   "volatility": 2.07,
+   "momentum": -5.1,
    "estStars": 8,
-   "value": -0.7,
+   "value": -0.6,
    "tags": [
     "STEADY"
    ],
@@ -1466,9 +1467,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.53,
-   "volatility": 3.55,
-   "momentum": -5.7,
+   "acceleration": -0.52,
+   "volatility": 3.52,
+   "momentum": -5.6,
    "estStars": 8,
    "value": -0.7,
    "tags": [
@@ -1484,9 +1485,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.6,
-   "volatility": 4.8,
-   "momentum": -7.2,
+   "acceleration": -0.59,
+   "volatility": 4.76,
+   "momentum": -7.1,
    "estStars": 8,
    "value": -0.9,
    "tags": [
@@ -1502,9 +1503,9 @@
    "delta4h": 0,
    "delta24h": 0,
    "delta72h": 0,
-   "acceleration": -0.47,
-   "volatility": 5.48,
-   "momentum": -7.4,
+   "acceleration": -0.46,
+   "volatility": 5.43,
+   "momentum": -7.3,
    "estStars": 8,
    "value": -0.9,
    "tags": [
@@ -1527,7 +1528,7 @@
     {
      "name": "Kai Cenat",
      "estStars": 8,
-     "momentum": 0.3,
+     "momentum": 0.2,
      "tags": [
       "COILED"
      ]
@@ -1543,14 +1544,14 @@
     {
      "name": "Sir Doge of the Coin",
      "estStars": 8,
-     "momentum": 0.1,
+     "momentum": 0.0,
      "tags": [
       "STEADY"
      ]
     }
    ],
    "starsUsed": 32,
-   "projectedMomentum": 1.0
+   "projectedMomentum": 0.8
   },
   "sleeperHeavy": {
    "picks": [
@@ -1565,7 +1566,7 @@
     {
      "name": "Kai Cenat",
      "estStars": 8,
-     "momentum": 0.3,
+     "momentum": 0.2,
      "tags": [
       "COILED"
      ]
@@ -1581,14 +1582,14 @@
     {
      "name": "Sir Doge of the Coin",
      "estStars": 8,
-     "momentum": 0.1,
+     "momentum": 0.0,
      "tags": [
       "STEADY"
      ]
     }
    ],
    "starsUsed": 32,
-   "projectedMomentum": 1.0
+   "projectedMomentum": 0.8
   },
   "contrarian": {
    "picks": [
@@ -1603,7 +1604,7 @@
     {
      "name": "Kai Cenat",
      "estStars": 8,
-     "momentum": 0.3,
+     "momentum": 0.2,
      "tags": [
       "COILED"
      ]
@@ -1619,14 +1620,14 @@
     {
      "name": "Sir Doge of the Coin",
      "estStars": 8,
-     "momentum": 0.1,
+     "momentum": 0.0,
      "tags": [
       "STEADY"
      ]
     }
    ],
    "starsUsed": 32,
-   "projectedMomentum": 1.0
+   "projectedMomentum": 0.8
   }
  },
  "disclaimer": "Scores are derived from Motion's public leaderboard (positions + 4-hour rank deltas). Star costs are estimated from rank, not the real card values. Nothing here is insider information."
