@@ -1,6 +1,6 @@
 {
  "source": "motion-official",
- "asOf": "2026-12-18T12:00:00Z",
+ "asOf": "2026-12-18T20:00:00Z",
  "sourceCapturedAt": null,
  "baselineCapturedAt": null,
  "stats": {},
@@ -62,16 +62,16 @@
    "isNew": false
   },
   {
-   "id": "5aff38c9-c6fc-55ac-a40b-125579b540ad",
-   "name": "Dave Portnoy",
+   "id": "ba610970-8b9e-5959-9d6a-d0a6eb6be4a4",
+   "name": "IShowSpeed",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "ba610970-8b9e-5959-9d6a-d0a6eb6be4a4",
-   "name": "IShowSpeed",
+   "id": "5aff38c9-c6fc-55ac-a40b-125579b540ad",
+   "name": "Dave Portnoy",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -86,14 +86,6 @@
    "isNew": false
   },
   {
-   "id": "e56e667f-aaf9-57fb-a415-a8d44f0d514a",
-   "name": "Gary Vaynerchuk",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "fdc5c7ad-322a-5229-afd8-a5587bd53952",
    "name": "Andrew Huberman",
    "handle": null,
@@ -102,8 +94,8 @@
    "isNew": false
   },
   {
-   "id": "8e99ee2e-a1bc-587a-8bb1-b333312e8076",
-   "name": "Greg Isenberg",
+   "id": "e56e667f-aaf9-57fb-a415-a8d44f0d514a",
+   "name": "Gary Vaynerchuk",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -118,8 +110,8 @@
    "isNew": false
   },
   {
-   "id": "25620b9a-0958-5b1e-855d-ab5cf12eb93e",
-   "name": "Logan Paul",
+   "id": "8e99ee2e-a1bc-587a-8bb1-b333312e8076",
+   "name": "Greg Isenberg",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -128,6 +120,14 @@
   {
    "id": "5e9a5bfe-cb85-58f1-926d-16b71ba7b6c2",
    "name": "Jake Lucky",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "25620b9a-0958-5b1e-855d-ab5cf12eb93e",
+   "name": "Logan Paul",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -182,6 +182,14 @@
    "isNew": false
   },
   {
+   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
+   "name": "Garry Tan",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
    "id": "50ddbaa9-f5e4-5fd6-96ee-103198820bb9",
    "name": "Mark Cuban",
    "handle": null,
@@ -192,14 +200,6 @@
   {
    "id": "023a0d73-5631-58da-84ff-d0f5e65804cf",
    "name": "MINHxDYNASTY",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
-   "name": "Garry Tan",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -230,24 +230,16 @@
    "isNew": false
   },
   {
-   "id": "8ff2ee17-bcce-57fe-abe9-c01f26653eff",
-   "name": "Clemente",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
-   "name": "Threadguy",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "36b225ea-f6fa-5426-bd03-8502b20aab40",
    "name": "xQc",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "8ff2ee17-bcce-57fe-abe9-c01f26653eff",
+   "name": "Clemente",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -264,6 +256,14 @@
   {
    "id": "ebb27868-ea50-5d2d-9261-2d21ffcc7b94",
    "name": "Theo Von",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
+   "name": "Threadguy",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -294,16 +294,16 @@
    "isNew": false
   },
   {
-   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
-   "name": "Bill Ackman",
+   "id": "bf7f370c-fada-5c53-84f9-43d5cbd2a5b0",
+   "name": "Ansem",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "bf7f370c-fada-5c53-84f9-43d5cbd2a5b0",
-   "name": "Ansem",
+   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
+   "name": "Bill Ackman",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -334,16 +334,16 @@
    "isNew": false
   },
   {
-   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
-   "name": "Lex Fridman",
+   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
+   "name": "Vitalik Buterin",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
-   "name": "Vitalik Buterin",
+   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
+   "name": "Lex Fridman",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -414,8 +414,8 @@
    "isNew": false
   },
   {
-   "id": "68e921a1-d7d5-5972-bd91-0ac4976d57f0",
-   "name": "Martin Shkreli",
+   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
+   "name": "Roon",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -430,14 +430,6 @@
    "isNew": false
   },
   {
-   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
-   "name": "Roon",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "342a4a5b-d8a8-5245-a146-7d41267b2b7b",
    "name": "Tarek Mansour",
    "handle": null,
@@ -446,8 +438,16 @@
    "isNew": false
   },
   {
-   "id": "6521f8d8-0d44-55cc-a6cf-c48b0d66c8aa",
-   "name": "Mert Mumtaz",
+   "id": "68e921a1-d7d5-5972-bd91-0ac4976d57f0",
+   "name": "Martin Shkreli",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "a6045306-6ab8-525d-a476-c9c4119f5658",
+   "name": "Toly",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -462,8 +462,8 @@
    "isNew": false
   },
   {
-   "id": "a6045306-6ab8-525d-a476-c9c4119f5658",
-   "name": "Toly",
+   "id": "6521f8d8-0d44-55cc-a6cf-c48b0d66c8aa",
+   "name": "Mert Mumtaz",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -526,16 +526,16 @@
    "isNew": false
   },
   {
-   "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
-   "name": "Naval",
+   "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
+   "name": "Aaron Levie",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
-   "name": "Aaron Levie",
+   "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
+   "name": "Naval",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -638,6 +638,6 @@
    "isNew": false
   }
  ],
- "collectedAt": "2026-12-18T14:54:03.277541Z",
- "slot": "2026-12-18T14"
+ "collectedAt": "2026-12-18T20:27:19.227781Z",
+ "slot": "2026-12-18T20"
 }
