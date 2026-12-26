@@ -1,6 +1,6 @@
 {
  "source": "motion-official",
- "asOf": "2026-12-26T12:00:00Z",
+ "asOf": "2026-12-26T20:00:00Z",
  "sourceCapturedAt": null,
  "baselineCapturedAt": null,
  "stats": {},
@@ -86,14 +86,6 @@
    "isNew": false
   },
   {
-   "id": "e56e667f-aaf9-57fb-a415-a8d44f0d514a",
-   "name": "Gary Vaynerchuk",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "d9bb6bf0-5dfa-5a03-b8c0-b804e4c38db0",
    "name": "DJ Akademiks",
    "handle": null,
@@ -102,16 +94,24 @@
    "isNew": false
   },
   {
-   "id": "25620b9a-0958-5b1e-855d-ab5cf12eb93e",
-   "name": "Logan Paul",
+   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
+   "name": "Lex Fridman",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "26092401-8724-5c9d-8378-ad8a24fb6293",
-   "name": "Lex Fridman",
+   "id": "e56e667f-aaf9-57fb-a415-a8d44f0d514a",
+   "name": "Gary Vaynerchuk",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "25620b9a-0958-5b1e-855d-ab5cf12eb93e",
+   "name": "Logan Paul",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -142,6 +142,22 @@
    "isNew": false
   },
   {
+   "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
+   "name": "Naval",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "1dfe081d-34c2-5933-99c9-9485383aa144",
+   "name": "PlaqueBoyMax",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
    "id": "b53942ba-71a6-5169-a79b-6fda7b52674f",
    "name": "Ludwig",
    "handle": null,
@@ -160,22 +176,6 @@
   {
    "id": "5e9a5bfe-cb85-58f1-926d-16b71ba7b6c2",
    "name": "Jake Lucky",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "460bdc38-0c7c-5e0f-8d19-20aca203c013",
-   "name": "Naval",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "1dfe081d-34c2-5933-99c9-9485383aa144",
-   "name": "PlaqueBoyMax",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -238,8 +238,8 @@
    "isNew": false
   },
   {
-   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
-   "name": "Threadguy",
+   "id": "023a0d73-5631-58da-84ff-d0f5e65804cf",
+   "name": "MINHxDYNASTY",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -254,16 +254,16 @@
    "isNew": false
   },
   {
-   "id": "0728df0d-f799-504b-aa99-b02968e153cd",
-   "name": "greg",
+   "id": "cceac8e6-5b48-50b6-9b73-6bc75890b25d",
+   "name": "Threadguy",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "023a0d73-5631-58da-84ff-d0f5e65804cf",
-   "name": "MINHxDYNASTY",
+   "id": "0728df0d-f799-504b-aa99-b02968e153cd",
+   "name": "greg",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -286,6 +286,14 @@
    "isNew": false
   },
   {
+   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
+   "name": "Garry Tan",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
    "id": "90340c16-e403-5eff-a384-cce0c637b5c6",
    "name": "Kai Trump",
    "handle": null,
@@ -296,14 +304,6 @@
   {
    "id": "ffff0019-d18f-575d-96f5-9d5883d9d09f",
    "name": "Murray Hill Guy",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
-   "id": "277bbb1f-fb22-53f9-ba24-9e9d04933990",
-   "name": "Garry Tan",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -326,16 +326,16 @@
    "isNew": false
   },
   {
-   "id": "bce70ac1-7c16-55e2-a249-b0619ac9a0fe",
-   "name": "David Sacks",
+   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
+   "name": "Bill Ackman",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "b24e1ce7-6378-5abe-83a6-eda0930d5d23",
-   "name": "Bill Ackman",
+   "id": "bce70ac1-7c16-55e2-a249-b0619ac9a0fe",
+   "name": "David Sacks",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -390,14 +390,6 @@
    "isNew": false
   },
   {
-   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
-   "name": "Roon",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "bf7f370c-fada-5c53-84f9-43d5cbd2a5b0",
    "name": "Ansem",
    "handle": null,
@@ -406,8 +398,16 @@
    "isNew": false
   },
   {
-   "id": "6521f8d8-0d44-55cc-a6cf-c48b0d66c8aa",
-   "name": "Mert Mumtaz",
+   "id": "3684bdca-10f0-58fc-9382-e6d8b583876e",
+   "name": "Roon",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
+   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
+   "name": "Vitalik Buterin",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -438,6 +438,14 @@
    "isNew": false
   },
   {
+   "id": "48e3454b-3eeb-517a-99cd-a68f6755215d",
+   "name": "ChooseRich",
+   "handle": null,
+   "position": 0,
+   "delta": 0,
+   "isNew": false
+  },
+  {
    "id": "fbd10f4e-634e-53c1-8dba-5c50f8636286",
    "name": "Tim Dillon",
    "handle": null,
@@ -446,16 +454,16 @@
    "isNew": false
   },
   {
-   "id": "587f5f3a-b821-51f7-98f8-22bb721bcca1",
-   "name": "Vitalik Buterin",
+   "id": "fabceff4-29ef-552e-838b-8faedb26415f",
+   "name": "Brian Chesky",
    "handle": null,
    "position": 0,
    "delta": 0,
    "isNew": false
   },
   {
-   "id": "48e3454b-3eeb-517a-99cd-a68f6755215d",
-   "name": "ChooseRich",
+   "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
+   "name": "Aaron Levie",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -478,14 +486,6 @@
    "isNew": false
   },
   {
-   "id": "fabceff4-29ef-552e-838b-8faedb26415f",
-   "name": "Brian Chesky",
-   "handle": null,
-   "position": 0,
-   "delta": 0,
-   "isNew": false
-  },
-  {
    "id": "aacb69c8-becb-5d57-867a-0b4bb701c937",
    "name": "Andrej Karpathy",
    "handle": null,
@@ -494,8 +494,8 @@
    "isNew": false
   },
   {
-   "id": "2baa7312-65a7-54aa-8880-ae17f4709a1c",
-   "name": "Aaron Levie",
+   "id": "6521f8d8-0d44-55cc-a6cf-c48b0d66c8aa",
+   "name": "Mert Mumtaz",
    "handle": null,
    "position": 0,
    "delta": 0,
@@ -638,6 +638,6 @@
    "isNew": false
   }
  ],
- "collectedAt": "2026-12-26T14:50:29.254103Z",
- "slot": "2026-12-26T14"
+ "collectedAt": "2026-12-26T20:03:29.955800Z",
+ "slot": "2026-12-26T20"
 }
